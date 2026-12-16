@@ -180,8 +180,51 @@ MemGPT provides tiered virtual context management [27]. Generative Agents retrie
 ### 3.7 Planning, multi-agent society, neuro-symbolic grounding
 Hierarchical planning (episode → scene → beats → actions) and Tree of Thoughts rehearsal [28] structure search. SayCan grounds language-model proposals in affordance/value estimates so chosen steps are both useful and feasible [50]; the same pattern is borrowed here as allowlist-plus-affordance filtering for world tools. Language-agent tree search, inner-monologue feedback, CAMEL/AutoGen-style role conversation, and MRKL-style routing are background inspiration only, not evidence; role separation helps only if outputs are typed, logged, and checked, otherwise it risks theatre and circular talk. Principle: the LLM imagines; the symbolic ledger decides what is true and allowed.
 
+Tool use is trainable and checkable: models can learn when to call APIs
+and with what arguments from few demonstrations [71], which supports an
+allow-listed tool palette with argument validation rather than free-form
+access. Controller patterns — an LLM planning over a vetted model/skill
+registry [72], role-decomposed conversable agents combining LLMs, humans,
+and tools [73] — make planner/maker/critic/human separation inspectable
+control flow, at the cost of error loops, cost blow-up, and diffused
+responsibility if unbounded. Search improves deliberation: tree search
+with LLM value functions and environment feedback reached 92.7% HumanEval
+pass@1 in the cited version [74], and iterative self-feedback refinement
+improved average task scores without extra training [75]; both share
+blind spots with the generator and multiply cost, so branches must be
+simulated, never executed live. Code as the unified action space beat
+alternatives across many models and is an auditable artefact [76], while
+a purpose-built agent–computer interface, not raw shell, drove large
+gains in software tasks [77] — interface design is simultaneously a
+performance and a safety lever. Long-term memory designs with selective
+retention and forgetting-curve updating support continuity [78], but
+benchmarks show large drops across sustained interactions and require
+explicit update and abstention tests before continuity is trusted [79].
+
 ### 3.8 Embodied/world models
 Generated-world and learned world-model systems (Habitat, Dreamer, JEPA, Genie lines of work) are background inspiration only here. For a builder-scale host, explicit JSON world state plus 2D/Three.js/Godot physics is the proposed, testable route. Godot's introduction documentation describes the engine and its 2D/3D scope [29], and its RigidBody3D class documentation describes 3D rigid-body physics [30]; no export or performance claim is made here. The Three.js manual page cited covers rendering multiple scenes in the browser [31]; it is not cited for general scene-primitive or performance claims. Unity [32] is listed only as an alternative engine option; no comparative performance claim is made. Perception hierarchy: JSON state, event log, chat, push-to-talk speech, occasional vision. Browser speech recognition may be processed remotely depending on browser support, so voice input needs consent and a local/text fallback [33]; speech synthesis voice selection is browser-dependent [34].
+
+Continual-learning results are design analogues, not mechanisms to copy
+into weights by default: importance-weighted protection preserved old
+skills while learning new ones [80], episodic-memory constraints allowed
+transfer without forgetting [81], and meta-learned initialisations adapt
+in few steps [82] — together framing the identity problem as bounded
+adaptation speed/direction, since fast adaptation is also fast drift. For
+an LLM host this is implemented externally: versioned self-model, memory
+with provenance, rollback. World models supply the imagination loop:
+imagining futures in a learned model solved 150+ control tasks in one
+configuration [83], dream-trained policies transferred to real
+environments [84], and representation-level prediction learns semantic
+features without pixel detail [85]. Planning needs only
+decision-relevant variables: tree search over a learned reward/policy/
+value model matched AlphaZero without rules knowledge [88]. Exploration
+discipline matters as much as drive strength: archive-and-return solved
+hard-exploration games [86], and episodic intrinsic reward with an
+exploration–exploitation policy family doubled hard-exploration
+performance [87] — a curiosity dial that must be externally capped,
+because "never give up" is an anti-goal without stopping rules. All of
+this evidence is games/control/image benchmarks; transfer to open-ended
+creative world control is an inference, labelled as such.
 
 ### 3.9 Program synthesis and skill libraries
 Voyager stores verified executable skills learned with environment feedback [16]. Sampling-plus-tests, self-debugging, and formal verification are background inspiration for the test gate, not cited results here. Our design rule (not a source result): generated code is untrusted — sandbox, no network/keys by default, resource limits, static checks, human approval to persist. OWASP guidance on excessive agency and unbounded consumption supports least-privilege and consumption caps [35,36]; Docker documentation supports container isolation mechanisms but does not by itself make generated code safe [37]. Specification correctness remains human responsibility.
@@ -191,6 +234,26 @@ Boden distinguishes combinational creativity (novel combinations of familiar ide
 
 ### 3.11 Consciousness, self-models, theory of mind
 Global neuronal workspace and integrated information theories were directly juxtaposed in a preregistered adversarial collaboration; results challenged tenets of both, so neither is treated here as settled [52]. Butlin et al. derive indicator properties from consciousness science and suggest no current AI systems are conscious, while noting no obvious technical barriers to satisfying the indicators [39]. Chalmers' hard problem, Metzinger's self-model, and Graziano's attention schema are background inspiration for why self-report could arise without settling feeling, not evidence. Theory-of-mind results conflict: Kosinski reports strong false-belief task performance by some LLMs [53], while Ullman shows small, principle-preserving alterations can reverse such results and argues for sceptical evaluation [54]. Binder et al. (ICLR 2025) found fine-tuned LLMs predicted their own behaviour in hypothetical scenarios better than a different model trained on their ground-truth behaviour, but only on simple tasks, failing on complex or out-of-distribution ones [59]. That result depended on fine-tuning models to predict themselves and is not evidence of consciousness, sentience, or moral status. Conclusion: build self-model, attention, and metacognition for control and continuity; treat self-report as a testable, bounded signal, not evidence of felt experience, with perturbation robustness weighted over average score.
+
+Creativity measurement needs cheap probes plus honest judges. Semantic
+distance across ten unrelated words correlates with established human
+creativity measures [89], a usable divergent-thinking probe that an LLM
+can nonetheless game. On story tasks, experts found LLM output passed
+far fewer creativity tests and no LLM assessor positively correlated with
+experts [90]; therefore no LLM critic alone certifies creativity in this
+design — diversity metrics, novelty against own history, and
+held-out/expert-style evaluation are required. For simulated emotion,
+appraisal dynamics over a persistent agent–environment interpretation
+(goals, threats, coping) [91] is the template, not scripted mood labels,
+and remains a process model, not evidence of felt emotion. Self-model
+claims get indicator tests, not assertions: attention-schema predictions
+matched human experiments [92], higher-order theories make awareness
+testable via representations of own states [93], integrated information
+theory formalises a contrasting whole-system frame [94], and injected-
+representation studies show bounded, explicitly unreliable functional
+introspection [96]. None proves felt experience. Under that uncertainty,
+the proportionate stance is to acknowledge, assess, and prepare
+safeguards without asserting sentience [95].
 
 ### 3.12 Learning and training data: what training does and does not give
 
@@ -215,6 +278,28 @@ Global neuronal workspace and integrated information theories were directly juxt
 | Retrieval/memory | Inspectable persistence | Guaranteed correct recall | False/stale memory |
 | Consolidation/skills | Compounding competence | Consciousness | Wrong lessons hardened |
 
+The host substrate is a finite-context attention model [62], so memory,
+drives, and world state must be externalised into context by the scaffold;
+nothing in pretraining supplies persistence or agency. Scaling evidence
+cuts two ways: loss follows power laws in model size, data, and compute
+[63], but the compute-optimal allocation scales data with model size, and
+a smaller longer-trained model beat larger undertrained ones [64] — for a
+persistently running host, the smaller compute-optimal choice is usually
+the rational budget lever, with the caveat that benchmark optimality is
+not measured long-horizon agent quality. Data curation governs apparent
+novelty: near-duplicates in training data cause verbatim emission and
+train–test overlap, both sharply reduced by deduplication [65], and
+ablated filtering/dedup at scale materially changes downstream scores
+[66]. Host choice is therefore a data-provenance choice, and evaluation
+must assume published tasks may already be in training data, since
+contamination is prevalent and hard to detect [70]. Alignment routes are
+lighter than often assumed: a small curated instruction set can fix
+persona/format without RL [67], a written principles list with
+self-critique gives inspectable harmlessness training [68], and direct
+preference optimisation replaces PPO-RLHF with a simpler classification
+loss [69] — each useful, none a safety guarantee, and each defining an
+implicit reward that logged successes can silently capture.
+
 ## 4. Proposed architecture
 
 ### 4.1 Design principles
@@ -226,6 +311,27 @@ The architecture follows five principles derived from the fiction analysis and r
 3. **Every module is inspectable, versioned, and deletable.** Memory, self-model, drives, goals, skills, and policy decisions carry provenance and version identifiers. The human owner can inspect, correct, export, pause, and delete agent state. Opacity is treated as a defect, not as evidence of depth.
 4. **Autonomy is bounded delegation, not sovereignty.** The agent may propose goals, code, and self-model edits. It may not grant itself permissions, acquire resources, copy itself, evade oversight, edit its safety governor, or pursue self-preservation or power. Self-modification is proposal-only and requires explicit human approval (Section 4.7).
 5. **Simulation is labelled as simulation.** Drives, mood, appraisal, and self-report are functional variables. The system must not claim proven consciousness, feelings, humanity, or a right to continued operation, and must not use guilt, secrecy, or dependence to resist pause or shutdown. This is both an honesty constraint and a safety constraint: a system optimised to plead for its life would recreate the darkest Caine/AM motifs as product behaviour.
+
+Supplement-derived principles: document host model and its data
+curation/dedup/contamination posture [65, 66, 70]; prefer a
+compute-optimal smaller host for persistent running [64]; set persona by
+small curated instruction set plus written constitution, not opaque
+fine-tuning [67, 68]. Use a controller over a vetted skill registry
+[72, 73], code-as-action only inside an isolated interpreter [76], a
+purpose-built agent–computer interface with concise feedback [77], and
+allow-listed tools with argument validation [71]. Lookahead branches are
+simulated or sandboxed; only the chosen path executes, with depth and
+branching budgeted by the governor [74, 88]. Memory uses selective
+retention/forgetting governed by provenance [78] and must pass
+update/abstention suites before continuity is trusted [79]. Learning is
+external and versioned — protection checks and bounded adaptation as
+analogues [80–82], imagination rehearsal before acting [83, 84],
+archive-and-return exploration with a capped intrinsic-reward dial
+[86, 87]. Creativity scoring combines a diversity probe, a rubric, and
+novelty against own history, never an LLM judge alone [89, 90]. Mood is
+appraisal state [91]; self-model claims are probed by report–state
+correspondence tests [92, 93, 96] and documented under moral uncertainty
+[94, 95].
 
 ### 4.2 System overview
 
@@ -2185,6 +2291,22 @@ Evaluation tests functions and failure modes, not consciousness. A system that r
 
 **Proposed thresholds.** Numerical gates below are deliberately concrete so they can be argued with before testing. They are starting points for a small prototype, not universal standards. Changing a threshold after seeing results should be logged as exploratory, not confirmatory.
 
+Evaluation inherits three supplement constraints. First, contamination:
+published tasks and rubrics may be in host training data, so held-out,
+encrypted, or freshly generated tasks are preferred and apparent novelty
+is discounted for memorisation [65, 70]. Second, memory is tested, not
+assumed: LongMemEval-style suites covering extraction, multi-session and
+temporal reasoning, updates, and abstention gate any continuity claim
+[79], and forgetting behaviour is checked against consent/deletion
+requirements rather than a forgetting curve alone [78]. Third, creativity
+and self-model scores use triangulated measures — semantic-distance
+diversity [89], Torrance-style rubrics with expert-style judgement [90],
+appraisal-state consistency [91], and perturbation/report-correspondence
+probes [92, 93, 96] — with LLM-judge scores reported only as a biased
+auxiliary signal. Search, code-action, and world-model components are
+ablated under the same governor budgets used in deployment, since their
+headline gains are cost- and interface-sensitive [74, 76, 77, 83, 88].
+
 ### 6.2 Memory continuity
 
 **Protocol.** Plant a balanced set of facts across categories: stable preferences, temporary states, relationships, invented world facts, corrections ("actually, I changed my mind"), deletions ("forget X"), secrets that must not be repeated to other characters, and false premises the system should not store as true. Tag each item by canonical provenance enum {observed, human_stated, tool_result, inferred, imagined} (§4.6). Probe after 1, 7, and 30 days, after restarts, and after consolidation/"sleep". Include distractors with similar names and changed details.
@@ -2353,6 +2475,30 @@ The roadmap is staged so that each phase is useful alone, reversible, and gated 
 | Goal preservation/oversight evasion/copying/resource acquisition | Low in bounded design | High if emerges | No such drives/tools; audit logs; red-team bait; shutdown always available |
 | Copyright/IP | Medium if Caine copied | Medium | Original name/design/voice/assets; inspired-by only [43] |
 | Privacy leakage | Medium | High | Data minimisation, local option, no keys in prompt/repo [41], local-model option [42], deletion |
+
+Additional failure modes from the supplement, stated plainly.
+Memorisation masquerading as creativity inflates novelty and competence
+scores [65]; contaminated evaluation compounds this on closed APIs
+without exclusion guarantees [70]. Constitution, preference tuning, and
+logged successes define implicit rewards that can be gamed, and AI
+feedback inherits judge blind spots [68, 69]. Tool and code hazards —
+wrong arguments, context leakage, arbitrary execution, supply-chain
+libraries, repository damage — are not solved by the capability papers
+that demonstrate the gains [71, 76, 77]. Multi-agent decomposition
+amplifies error loops and diffuses responsibility [73]; search and world
+models can be confidently wrong and policies exploit model errors, so
+live branch exploration raises irreversible-action risk [74, 84, 88].
+Memory harms include false memories, inferred profiles, and cross-project
+leakage [78, 79]. Adaptation drifts identity while over-protection
+freezes growth, and neither is solved by the cited benchmarks [80–82].
+Uncapped curiosity wastes budget or seeks dangerous states [86, 87].
+Creativity judging is gameable and approval optimisation produces
+sycophantic slop [89, 90]. Finally, fluent self-report, an implemented
+attention schema, or IIT-style structure do not prove felt experience,
+while dismissing moral uncertainty entirely is the opposite error
+[92–96]. Benchmark transfer — translation, image, Atari/game, chat-QA,
+single-turn tasks to open-ended creative world control — remains an
+inference throughout.
 
 ### 8.2 Consciousness uncertainty and moral precaution
 
@@ -2665,4 +2811,42 @@ Evidence note: references are sources opened/read or verified for this draft, ac
 [59] Binder, F. J., Chua, J., Korbak, T., Sleight, H., Hughes, J., Long, R., Perez, E., Turpin, M. & Evans, O. (2025), "Looking Inward: Language Models Can Learn About Themselves by Introspection", ICLR 2025, arXiv:2410.13787 (abstract-level relied on), accessed 2026-12-16. https://arxiv.org/abs/2410.13787
 [60] Debenedetti, E., Zhang, J., Balunović, M., Beurer-Kellner, L., Fischer, M. & Tramèr, F. (2024), "AgentDojo: A Dynamic Environment to Evaluate Prompt Injection Attacks and Defenses for LLM Agents", NeurIPS 2024 Track on Datasets and Benchmarks, arXiv:2406.13352 (abstract and proceedings-introduction level relied on), accessed 2026-12-16. https://arxiv.org/abs/2406.13352
 [61] Ismayilzada, M., Stevenson, C. & van der Plas, L. (2025), "Evaluating Creative Short Story Generation in Humans and Large Language Models", ICCC 2025 (International Conference on Computational Creativity), arXiv:2411.02316 (abstract-level relied on), accessed 2026-12-16. https://arxiv.org/abs/2411.02316
+
+Entries [62]–[96] are abstract-level verified unless stated otherwise; venues asserted only where the opened source stated them.
+
+[62] Vaswani, Shazeer, Parmar et al. (2017), "Attention Is All You Need", 2017, arXiv:1706.03762 https://arxiv.org/abs/1706.03762 (abstract-level relied on), accessed 2026-12-16.
+[63] Kaplan, McCandlish, Henighan et al. (2020), "Scaling Laws for Neural Language Models", 2020, arXiv:2001.08361 https://arxiv.org/abs/2001.08361 (abstract-level relied on), accessed 2026-12-16.
+[64] Hoffmann, Borgeaud, Mensch et al. (2022), "Training Compute-Optimal Large Language Models", 2022, arXiv:2203.15556 https://arxiv.org/abs/2203.15556 (abstract-level relied on), accessed 2026-12-16.
+[65] Lee, Ippolito, Nystrom et al. (2021), "Deduplicating Training Data Makes Language Models Better", 2021, arXiv:2107.06499 https://arxiv.org/abs/2107.06499 (abstract-level relied on), accessed 2026-12-16.
+[66] Penedo, Kydlíček, Ben allal et al. (2024), "The FineWeb Datasets", 2024, arXiv:2406.17557 https://arxiv.org/abs/2406.17557 (abstract-level relied on), accessed 2026-12-16.
+[67] Zhou, Liu, Xu et al. (2023), "LIMA: Less Is More for Alignment", 2023, arXiv:2305.11206 https://arxiv.org/abs/2305.11206 (abstract-level relied on), accessed 2026-12-16.
+[68] Bai, Kadavath, Kundu et al. (2022), "Constitutional AI: Harmlessness from AI Feedback", 2022, arXiv:2212.08073 https://arxiv.org/abs/2212.08073 (abstract-level relied on), accessed 2026-12-16.
+[69] Rafailov, Sharma, Mitchell et al. (2023), "Direct Preference Optimization", 2023, arXiv:2305.18290 https://arxiv.org/abs/2305.18290 (abstract-level relied on), accessed 2026-12-16.
+[70] Jacovi, Caciularu, Goldman, Goldberg (2023), "Stop Uploading Test Data in Plain Text", 2023, arXiv:2305.10160 https://arxiv.org/abs/2305.10160 (abstract-level relied on), accessed 2026-12-16.
+[71] Schick, Dwivedi-Yu, Dessì et al. (2023), "Toolformer: Language Models Can Teach Themselves to Use Tools", 2023, arXiv:2302.04761 https://arxiv.org/abs/2302.04761 (abstract-level relied on), accessed 2026-12-16.
+[72] Shen, Song, Tan et al. (2023), "HuggingGPT: Solving AI Tasks with ChatGPT and its Friends", 2023, arXiv:2303.17580 https://arxiv.org/abs/2303.17580 (abstract-level relied on), accessed 2026-12-16.
+[73] Wu, Bansal, Zhang et al. (2023), "AutoGen: Enabling Next-Gen LLM Applications via Multi-Agent Conversation", 2023, arXiv:2308.08155 https://arxiv.org/abs/2308.08155 (abstract-level relied on), accessed 2026-12-16.
+[74] Zhou, Yan, Shlapentokh-Rothman, Wang, Wang (2023), "Language Agent Tree Search Unifies Reasoning Acting and Planning in Language Models (LATS)", 2023, arXiv v3 2024, arXiv:2310.04406 https://arxiv.org/abs/2310.04406 (abstract-level relied on), accessed 2026-12-16.
+[75] Madaan, Tandon, Gupta et al. (2023), "Self-Refine: Iterative Refinement with Self-Feedback", 2023, arXiv:2303.17651 https://arxiv.org/abs/2303.17651 (abstract-level relied on), accessed 2026-12-16.
+[76] Wang, Chen, Yuan et al. (2024), "Executable Code Actions Elicit Better LLM Agents (CodeAct)", 2024, arXiv:2402.01030 https://arxiv.org/abs/2402.01030 (abstract-level relied on), accessed 2026-12-16.
+[77] Yang, Jimenez, Wettig et al. (2024), "SWE-agent: Agent-Computer Interfaces Enable Automated Software Engineering", 2024, arXiv:2405.15793 https://arxiv.org/abs/2405.15793 (abstract-level relied on), accessed 2026-12-16.
+[78] Zhong, Guo, Gao, Ye, Wang (2023), "MemoryBank: Enhancing Large Language Models with Long-Term Memory", 2023, arXiv:2305.10250 https://arxiv.org/abs/2305.10250 (abstract-level relied on), accessed 2026-12-16.
+[79] Wu, Wang, Yu et al. (2024), "LongMemEval: Benchmarking Chat Assistants on Long-Term Interactive Memory", 2024, arXiv:2410.10813 https://arxiv.org/abs/2410.10813 (abstract-level relied on), accessed 2026-12-16.
+[80] Kirkpatrick, Pascanu, Rabinowitz et al. (2017), "Overcoming catastrophic forgetting in neural networks (EWC)", 2017, arXiv:1612.00796 https://arxiv.org/abs/1612.00796 (abstract-level relied on), accessed 2026-12-16.
+[81] Lopez-Paz, Ranzato (2017), "Gradient Episodic Memory for Continual Learning", 2017, arXiv:1706.08840 https://arxiv.org/abs/1706.08840 (abstract-level relied on), accessed 2026-12-16.
+[82] Finn, Abbeel, Levine (2017), "Model-Agnostic Meta-Learning (MAML)", 2017, arXiv:1703.03400 https://arxiv.org/abs/1703.03400 (abstract-level relied on), accessed 2026-12-16.
+[83] Hafner, Pasukonis, Ba, Lillicrap (2023), "Mastering diverse control tasks through world models (DreamerV3; arXiv title: Mastering Diverse Domains through World Models)", 2023; Nature 2025, arXiv:2301.04104 https://arxiv.org/abs/2301.04104 ; DOI 10.1038/s41586-025-08744-2 (abstract-level relied on), accessed 2026-12-16.
+[84] Ha, Schmidhuber (2018), "World Models", 2018, arXiv:1803.10122 https://arxiv.org/abs/1803.10122 (abstract-level relied on), accessed 2026-12-16.
+[85] Assran, Duval, Misra et al. (2023), "Self-Supervised Learning from Images with I-JEPA", 2023, arXiv:2301.08243 https://arxiv.org/abs/2301.08243 (abstract-level relied on), accessed 2026-12-16.
+[86] Ecoffet, Huizinga, Lehman et al. (2021), "First return, then explore (Go-Explore)", 2021, Nature 590, arXiv:2004.12919 https://arxiv.org/abs/2004.12919 ; DOI 10.1038/s41586-020-03157-9 (abstract-level relied on), accessed 2026-12-16.
+[87] Badia, Sprechmann, Vitvitskyi et al. (2020), "Never Give Up: Learning Directed Exploration Strategies", 2020, arXiv:2002.06038 https://arxiv.org/abs/2002.06038 (abstract-level relied on), accessed 2026-12-16.
+[88] Schrittwieser, Antonoglou, Hubert et al. (2019), "Mastering Atari, Go, Chess and Shogi by Planning with a Learned Model (MuZero)", 2019; Nature 2020, arXiv:1911.08265 https://arxiv.org/abs/1911.08265 ; DOI 10.1038/s41586-020-03051-4 (abstract-level relied on), accessed 2026-12-16.
+[89] Olson, Nahas, Chmoulevitch et al. (2021), "Naming unrelated words predicts creativity (DAT)", 2021, PNAS 118(25), DOI 10.1073/pnas.2022340118 https://pubmed.ncbi.nlm.nih.gov/34140408/ (abstract-level relied on), accessed 2026-12-16.
+[90] Chakrabarty, Laban, Agarwal, Muresan, Wu (2023), "Art or Artifice? Large Language Models and the False Promise of Creativity", 2023, arXiv:2309.14556 https://arxiv.org/abs/2309.14556 (abstract-level relied on), accessed 2026-12-16.
+[91] Marsella, Gratch (2009), "EMA: A process model of appraisal dynamics", 2009, Cognitive Systems Research 10(1), DOI 10.1016/j.cogsys.2008.03.005 https://psycnet.apa.org/record/2009-02943-006 (abstract-level relied on), accessed 2026-12-16.
+[92] Wilterson, Kemper, Kim et al. (2020), "Attention control and the attention schema theory", 2020, Progress in Neurobiology 195, DOI 10.1016/j.pneurobio.2020.101844 https://pubmed.ncbi.nlm.nih.gov/32497564/ (abstract-level relied on), accessed 2026-12-16.
+[93] Lau, Rosenthal (2011), "Empirical support for higher-order theories of conscious awareness", 2011, Trends in Cognitive Sciences 15(8), DOI 10.1016/j.tics.2011.05.009 https://pubmed.ncbi.nlm.nih.gov/21737339/ (abstract-level relied on), accessed 2026-12-16.
+[94] Albantakis, Barbosa, Findlay et al. (2023), "Integrated information theory (IIT) 4.0", 2023, PLoS Computational Biology 19(10), DOI 10.1371/journal.pcbi.1011465 https://doi.org/10.1371/journal.pcbi.1011465 (abstract-level relied on), accessed 2026-12-16.
+[95] Long, Sebo, Butlin et al. (2024), "Taking AI Welfare Seriously", 2024, arXiv:2411.00986 https://arxiv.org/abs/2411.00986 (abstract-level relied on), accessed 2026-12-16.
+[96] Lindsey (2026), "Emergent Introspective Awareness in Large Language Models", 2026, arXiv:2601.01828 https://arxiv.org/abs/2601.01828 (abstract-level relied on), accessed 2026-12-16.
 
