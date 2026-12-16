@@ -1,0 +1,19 @@
+% Professional paper preamble — used by pandoc.yaml (include-in-header).
+% Compile with XeLaTeX/LuaLaTeX for full Unicode; pdfLaTeX mostly works.
+\usepackage[margin=2.4cm]{geometry}
+\usepackage{booktabs,longtable,array,graphicx,xcolor}
+\usepackage[colorlinks=true,linkcolor=blue!50!black,citecolor=blue!50!black,urlcolor=blue!60!black]{hyperref}
+\usepackage{caption}
+\captionsetup{font=small,labelfont=bf}
+\usepackage{enumitem}
+\setlist{nosep,leftmargin=*}
+\usepackage{microtype}
+\usepackage{titlesec}
+\titleformat{\section}{\large\bfseries}{\thesection}{0.6em}{}
+\titleformat{\subsection}{\normalsize\bfseries}{\thesubsection}{0.6em}{}
+\linespread{1.06}
+\setlength{\parskip}{0.45em}
+\setlength{\parindent}{0pt}
+% Long URLs / code lines should break rather than overflow:
+\usepackage{xurl}
+\sloppy

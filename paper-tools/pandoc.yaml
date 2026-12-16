@@ -1,0 +1,20 @@
+# Pandoc defaults: pandoc --defaults paper-tools/pandoc.yaml paper.md -o paper-tools/paper.tex
+# For PDF via LaTeX (needs xelatex): add  --pdf-engine=xelatex -o paper-tools/paper.pdf
+from: markdown+pipe_tables+raw_tex
+to: latex
+standalone: true
+number-sections: false   # paper.md already carries § numbering in headings
+toc: false               # paper.md has its own Contents list
+bibliography: paper-tools/references.bib
+citeproc: false          # citations stay as [n] matching paper numbering; flip on if converting to [@refNN]
+include-in-header:
+  - paper-tools/preamble.tex
+variables:
+  documentclass: article
+  fontsize: 11pt
+  linestretch: 1.06
+  colorlinks: true
+metadata:
+  title: "From Ringmaster to Bounded Creative Agent: Architecture for a Persistent, Self-Goal-Generating AI Inspired by Caine and AM"
+  author: "Duck (founder/creative director) · Muse research company"
+  date: "16 December 2026"
