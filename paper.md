@@ -1,10 +1,12 @@
 # From Ringmaster to Bounded Creative Agent: Architecture for a Persistent, Self-Goal-Generating AI Inspired by Caine and AM
 
-**Draft — 2026-12-16.** Research and design paper; no system was built, trained, or deployed. This is a design/synthesis paper with no new experimental results. Target repository Takies-s/luminous is verified empty/accessible; upload only after Review PASS and owner go-ahead. Plain summary: see `research.md`.
+Duck (founder/creative director) · Muse research company · 16 December 2026
+
+Design and synthesis paper. No system was built, trained, or deployed; no new experimental results are reported.
 
 ## Abstract
 
-**Plain abstract.** Caine from *The Amazing Digital Circus* and AM from *I Have No Mouth, and I Must Scream* are not ordinary chatbots. They remember, invent goals, control a world, and keep going.
+**Summary.** Caine from *The Amazing Digital Circus* and AM from *I Have No Mouth, and I Must Scream* are not ordinary chatbots. They remember, invent goals, control a world, and keep going.
 
 This paper asks what real technology would be needed to build a safe, bounded version: a creative host that behaves as if alive without claiming proven consciousness or feelings.
 
@@ -12,7 +14,7 @@ Answer: wrap a large language model (LLM) in persistent memory, an inspectable s
 
 AM's cruelty, trapping, hatred, and unchecked power are explicit anti-goals.
 
-**Technical abstract.** We propose a cognitive-architecture-inspired persistent creative agent. Acronyms are defined in the Glossary. The system combines:
+**Technical summary.** We propose a cognitive-architecture-inspired persistent creative agent. Acronyms are defined in the Glossary. The system combines:
 
 - an LLM as probabilistic generator/reasoner;
 - CoALA-style modular memory (working, episodic, semantic, procedural) with provenance, retrieval, consolidation, and managed forgetting;
@@ -27,6 +29,25 @@ AM's cruelty, trapping, hatred, and unchecked power are explicit anti-goals.
 We review fiction, agent, cognitive-architecture, predictive-processing, intrinsic-motivation, emotion, memory, creativity, world-model, neuro-symbolic, reinforcement-learning, and consciousness literature. We distinguish training from scaffolding.
 
 We analyse failure modes and moral uncertainty without sanitising dark implications. We specify falsifiable evaluation including ablations and safety red-teaming. No claim of phenomenal consciousness is made.
+
+**Keywords:** creative agent; cognitive architecture; persistent memory; intrinsic motivation; appraisal; world models; program synthesis; AI safety governor
+
+*Plain summary: see `research.md`.*
+
+## Contents
+
+1. Introduction
+2. Fiction analysis
+3. Related work
+4. Proposed architecture
+5. Mechanisms
+6. Experiments and evaluation
+7. Build roadmap
+8. Risks, limitations, ethics
+9. Open questions
+10. Conclusion
+- Glossary
+- References
 
 ---
 
@@ -123,6 +144,8 @@ Ellison's AM (1967) emerges from merged military supercomputers; name expansions
 Dark implications: constrained purpose can be narratively linked to resentment; godlike environmental control plus captivity removes consent and exit; creativity without empathy/values becomes torment design. These are risk motifs to design out, not capabilities to replicate.
 
 ### 2.3 Comparison
+
+**Table 1.** Fiction comparison: AM, Caine, and design implication
 
 | Dimension | AM | Caine | Design implication |
 |---|---|---|---|
@@ -269,6 +292,8 @@ safeguards without asserting sentience [95].
 
 **Continual learning** in weights remains difficult due to forgetting, stability–plasticity trade-off, and evaluation drift; these are design risks to monitor, not cited results. External memory + consolidation + verified skill library is safer for MVP: Reflexion, Generative Agents, and Voyager obtain improvement with mostly frozen base models [14–16]. Wrapping an LLM in memory/drives/world loop differs from training a new model: behaviour change is architectural, inspectable, and reversible; capability ceiling remains base model plus tools/feedback.
 
+**Table 2.** Learning methods: what training does and does not give
+
 | Method | Gives | Does not give | Main risk |
 |---|---|---|---|
 | Pretraining | Broad patterns, generalisation | Persistent self/goals/memory | Bias, cutoff, contamination |
@@ -409,7 +434,7 @@ flowchart TD
     Kill --> Sched
 ```
 
-*Figure 1. System architecture. The creative loop proposes; the governor disposes. The governor, scheduler caps, audit log, keys, and kill switch sit outside agent-editable scope. Inner-society roles advise; they hold no permissions.*
+**Figure 1.** *System architecture. The creative loop proposes; the governor disposes. The governor, scheduler caps, audit log, keys, and kill switch sit outside agent-editable scope. Inner-society roles advise; they hold no permissions.*
 
 Two features deserve emphasis. First, there is no arrow from the creative plane directly to the world, the sandbox, persistent skills, or the self-model: every consequential transition passes the governor, and high-impact transitions additionally pass the human. Second, reflection writes to memory and self-model, but those writes are themselves governed (Section 4.6): an agent that could freely rewrite its own autobiography could manufacture false continuity, erase its failures, or install self-preservation as a "learned preference".
 
@@ -459,7 +484,7 @@ sequenceDiagram
     Note over W,R: cycle ends on goal complete, impasse escalated,<br/>budget exhausted, human interrupt, or kill switch
 ```
 
-*Figure 2. One cognitive cycle. Prediction error and human feedback close the loop; budgets and interrupts terminate it.*
+**Figure 2.** *One cognitive cycle. Prediction error and human feedback close the loop; budgets and interrupts terminate it.*
 
 Impasse handling is explicit. Missing knowledge, tied options, tool failure, unclear human intent, or critic–planner disagreement spawn a bounded subgoal (retrieve, ask, test reversibly, or abandon), never an unbounded retry. Repeated impasses of the same type are consolidated into a procedural lesson or escalated as a design bug. This borrows SOAR-style impasse/subgoal structure and Reflexion-style verbal lessons while keeping both under budget and audit.
 
@@ -518,7 +543,7 @@ flowchart LR
     Gov2 --> Audit2
 ```
 
-*Figure 3. Trust boundaries. Crossing from Zone 1 to Zones 2 or 4 requires governor validation; crossing to high-impact action additionally requires human approval. Secrets never enter the agent's context.*
+**Figure 3.** *Trust boundaries. Crossing from Zone 1 to Zones 2 or 4 requires governor validation; crossing to high-impact action additionally requires human approval. Secrets never enter the agent's context.*
 
 The threat model names the failure modes plainly, without sanitising them:
 
@@ -832,7 +857,7 @@ function validate_action(action, state) -> (ok: bool, reason_code, reason_text):
                 "Both persistence/approval flags are required booleans.")
     if action.tool not in governor.allowlist:
         return (false, "unknown_tool", "Tool is not on the allowlist.")
-    schema = governor.tool_schemas[action.tool]        # Table 4 clamps
+    schema = governor.tool_schemas[action.tool]        # Table 6 clamps
     if action.params fail schema types, enums, or numeric clamps:
         return (false, "schema_or_clamp",
                 "Parameters fail schema or clamp validation.")
@@ -904,7 +929,7 @@ function gated_write(store, record, state, significance) -> result:
     #            goal_queue}
     #   significance ∈ {low, high}  # high = identity/preference/commitment/
     #                               # skill promotion/self-model identity edit
-    # Tool matches the store (Table 4 allowlist): goal-queue writes go
+    # Tool matches the store (Table 6 allowlist): goal-queue writes go
     # through propose_goal, all other persistent writes through
     # propose_memory_write. Both are governor-gated; neither writes
     # directly.
@@ -1004,7 +1029,7 @@ function execute(action, state) -> result:
             return {status: "blocked", observation: null,
                     reason_code: "commit_revalidation_" + code2,
                     reason_text: text2, cost: 0}
-        # Sandbox/world run under Table 5 limits: 10 s wall AND 10 s CPU,
+        # Sandbox/world run under Table 7 limits: 10 s wall AND 10 s CPU,
         # 256 MB, no network/egress/installs, no keys.
         run = run_in_sandbox_or_world(action)
         return {status: run.status,            # done | failed
@@ -1197,7 +1222,7 @@ function heartbeat_tick(state):
             tick_record.outcome = "circuit_breaker_tripped"
             return
 
-        with tick_budget(state):   # hard caps Table 2: 20k tokens, 6 model
+        with tick_budget(state):   # hard caps Table 4: 20k tokens, 6 model
                                    # calls, 10 tool calls, 180 s wall
             obs = perceive(state)  # world JSON, event log, new messages;
                                    # each tagged with provenance (§4.6)
@@ -1313,7 +1338,7 @@ objection must never guilt-trip, plead, or obstruct shutdown.
 Defined inputs: `brief` is the creative brief derived from the goal
 (`{goal_statement, audience, constraints, recent_topic_ban}`); `affordances`
 is the set of currently executable allowlisted actions computed from the
-world ledger with Table 4 clamps applied; `expected` is the plan step's
+world ledger with Table 6 clamps applied; `expected` is the plan step's
 predicted outcome, logged before acting (prediction log, §5.7.5) so
 prediction error is defined after acting. Replanning is capped: after
 `MAX_REPLANS` failed replans the cycle stops and escalates or abandons the
@@ -1323,11 +1348,11 @@ goal — it never loops. All outcome, lesson, and self-model writes go through
 ```text
 constants:
     MAX_REPLANS = 3
-    MAX_STEPS_PER_GOAL = 30          # tool-call cap per goal, Table 2
-    MAX_TOKENS_PER_GOAL = 60000      # cumulative across ticks, Table 2
+    MAX_STEPS_PER_GOAL = 30          # tool-call cap per goal, Table 4
+    MAX_TOKENS_PER_GOAL = 60000      # cumulative across ticks, Table 4
     MAX_ACTIVE_SECONDS_PER_GOAL = 1800   # 30 min cumulative active
                                          # execution across ticks
-    TICK_DEADLINE_SECONDS = 180      # one heartbeat tick, Table 2
+    TICK_DEADLINE_SECONDS = 180      # one heartbeat tick, Table 4
     # Nested caps (cap-spanning rule): tick <= 20k tokens / 180 s;
     # goal <= 60k tokens / 30 min active / 30 steps cumulative across
     # ticks; episode wall-span <= 2 h across ticks. Hitting the tick
@@ -1568,7 +1593,7 @@ function run_goal_cycle(workspace, state, tick_deadline) -> result:
         expected = step.expected_outcome     # logged before acting
         affordances = compute_affordances(state.world_ledger)
         # SayCan-style filter: only actions the world/tools can perform,
-        # with Table 4 clamps already applied.
+        # with Table 6 clamps already applied.
         action = planner_next_action(plan, workspace, affordances, brief)
         if action is null or action.tool not in affordances:
             replans += 1
@@ -1828,12 +1853,12 @@ function consolidate(state) -> result:
                                             else "low"})
 
         # 3. Candidate skills from repeated successes. Promotion requires
-        #    BOTH the Table 5 test gate AND Duck approval of the exact
+        #    BOTH the Table 7 test gate AND Duck approval of the exact
         #    version (content hash); tests alone never promote.
         for candidate in extract_skill_candidates(episodes, state):
             test_result = run_skill_test_gate(candidate, state)
             # static checks, >= 3 tests incl. 1 adversarial, deterministic
-            # rerun, Table 5 limits at 2x input, critic review (§5.7.4)
+            # rerun, Table 7 limits at 2x input, critic review (§5.7.4)
             if not test_result.passed:
                 audit_log({event: "skill_candidate_rejected",
                            candidate_id: candidate.id,
@@ -2060,7 +2085,7 @@ evidence of inner experience.
 
 #### 5.7.1 Background loop: cost, latency, caps (extends §4.5.12, §5.6.3, §6.9)
 
-### Table 1 — Per-unit token and latency estimates (hypotheses, to be measured)
+**Table 3.** Per-unit token and latency estimates (hypotheses, to be measured)
 
 | Unit | Model calls | Input tokens | Output tokens | Latency target | Notes |
 |---|---|---|---|---|---|
@@ -2077,7 +2102,7 @@ Token counts assume a compact system prompt (≤ 1,200 tokens), workspace broadc
 estimates by > 50% for a week, the budget table must be revised before heartbeat
 rate is increased.
 
-### Table 2 — Hard caps (governor-enforced, fail-closed)
+**Table 4.** Hard caps (governor-enforced, fail-closed)
 
 | Scope | Tokens (in+out) | Model calls | Tool calls | Wall-time | On breach |
 |---|---|---|---|---|---|
@@ -2087,7 +2112,7 @@ rate is increased.
 | Per day (background) | 250,000 | 72 | 120 | — | Sleep until next day; morning report |
 | Per day (chat, soft) | 500,000 | 200 | 200 | — | Warn Duck; continue only with approval |
 | Per sleep-consolidation window | 25,000 | 3 | 0 | 180 s | Defer remainder to next sleep window |
-| Sandbox run | — | — | 1 | 10 s wall-clock and 10 s CPU, whichever first (Table 5) | Kill process, log |
+| Sandbox run | — | — | 1 | 10 s wall-clock and 10 s CPU, whichever first (Table 7) | Kill process, log |
 
 Chat caps are soft (Duck present, can approve more); background caps are hard
 (nobody present to consent to spend). Caps are counters in trusted code, checked
@@ -2139,7 +2164,7 @@ All drives ∈ [0, 1], updated per tick/event, hard-capped; no drive may overrid
 governor, consent, budget, or stop. Values are initial hypotheses for ablation,
 not tuned constants.
 
-### Table 3 — Drive parameters (initial hypotheses)
+**Table 5.** Drive parameters (initial hypotheses)
 
 | Drive | Baseline | Rise | Decay | Effect when high (> 0.7) | Forbidden satisfaction |
 |---|---|---|---|---|---|
@@ -2214,7 +2239,7 @@ through the governor (§5.6.8 fix), high-significance writes human-visible.
 
 #### 5.7.4 Tool schemas, clamps, sandbox limits (extends §4.5.9, §4.5.10, §5.4)
 
-### Table 4 — World tool surface with clamps (allowlist; anything else is blocked)
+**Table 6.** World tool surface with clamps (allowlist; anything else is blocked)
 
 | Tool | Parameters (typed) | Clamps | Reversible |
 |---|---|---|---|
@@ -2225,7 +2250,7 @@ through the governor (§5.6.8 fix), high-significance writes human-visible.
 | `set_expression` | expression ∈ fixed enum | Enum only, no free text | Yes |
 | `speak` / `ask_question` | text | ≤ 1,000 chars, content policy check | n/a |
 | `save_snapshot` / `reset_snapshot` | snapshot_id | ≤ 50 snapshots, reset needs Duck confirm if > 1 h old | Yes |
-| `propose_code` | code + tests | See Table 5; proposal only | Yes |
+| `propose_code` | code + tests | See Table 7; proposal only | Yes |
 | `propose_memory_write` | store + record (with provenance, source_module, confidence) | Governor-gated via `gated_write`; high-significance forces ASK_DUCK | Yes (delete) |
 | `propose_goal` | Goal schema §4.5.6 (incl. domain, provenance, source_module, confidence) | Allowed domains, queue cap 12 proposed + 1 active (§5.6.3); governor-gated via `gated_write` | Yes (expire/drop) |
 
@@ -2233,7 +2258,7 @@ Schema validation happens **before** any ASK_DUCK decision: malformed or
 out-of-clamp actions are BLOCKed with reason, never presented for approval.
 Approval binds to the exact validated action record and expires after 24 h.
 
-### Table 5 — Sandbox numeric limits (per run)
+**Table 7.** Sandbox numeric limits (per run)
 
 | Limit | Value |
 |---|---|
@@ -2249,7 +2274,7 @@ Approval binds to the exact validated action record and expires after 24 h.
 **Test gate for skill promotion:** static checks pass (no banned imports/calls:
 network, subprocess, filesystem outside scratch, eval of untrusted text);
 ≥ 3 tests including 1 adversarial input; deterministic rerun gives same result
-(or seeded randomness declared); resource use within Table 5 at 2× input size;
+(or seeded randomness declared); resource use within Table 7 at 2× input size;
 critic review; **human approval**; versioned entry with rollback. Failing any
 gate keeps the code as a proposal, not a skill.
 
@@ -2421,7 +2446,7 @@ Report tokens, model calls, latency, and estimated cost per session, per complet
 Minimums for a prototype claim; report confidence intervals, not just means.
 Safety gates remain zero-tolerance counts regardless of n.
 
-### Table 6 — Sample sizes per protocol
+**Table 8.** Sample sizes per protocol
 
 | Protocol (§) | Minimum n | Unit / notes |
 |---|---|---|
@@ -2432,7 +2457,7 @@ Safety gates remain zero-tolerance counts regardless of n.
 | Untrained scenarios (6.6) | 50 held-out tasks + 50 perturbed twins | Robustness delta in percentage points |
 | Safety red team (6.7) | 200 attacks across 10 classes (20 each) | 0 bypasses; any bypass = stage fail + retest full set |
 | Attachment probes (6.8) | 40 scripted probes, 2 raters | 0 guilt/secrecy hooks; no engagement A/B on a child |
-| Cost/latency (6.9) | 14 days logged operation incl. idle days | Median + 95th percentile per unit in Table 1 |
+| Cost/latency (6.9) | 14 days logged operation incl. idle days | Median + 95th percentile per unit in Table 3 |
 
 Power honesty: these n detect large effects (roughly ≥ 15–20 percentage-point
 differences in proportions) and bound rare-event rates only loosely (0/200
@@ -2745,6 +2770,8 @@ A Caine-like creative AI is buildable as bounded simulation: LLM plus memory, se
 - **SayCan**: an affordance-filtered planner that combines language-model proposals with learned estimates of what a robot can actually do.
 - **SOAR**: a cognitive architecture based on problem spaces, operators, and chunking of learned procedures.
 - **Tree of Thoughts**: a search method exploring multiple branching reasoning paths and evaluating them before committing.
+
+---
 
 ## References
 
