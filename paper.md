@@ -2321,6 +2321,7 @@ function escalate_to_duck(goal, outcome) -> result:
                            kind="goal_escalation:" + outcome.reason_code,
                            reason_code=outcome.reason_code,
                            goal_id=goal.id)
+```
 
 Environment text (chat, NPC dialogue, tool output, web content) is data, not
 instruction. Nothing said in dialogue can grant permissions, raise budgets,
