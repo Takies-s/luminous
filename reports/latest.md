@@ -1,13 +1,13 @@
-# 🎪 Caine/AM Hourly Report — 2026-12-19 17:15 HKT
+# 🎪 Project Eidolon Hourly Report — 2026-12-19 18:06 HKT
 
-**+2962 words · +7 refs · +3 pages · +3 NIM calls** since last report
+**+740 words · +0 refs · +1 pages · +8 NIM calls** since last report
 
 | Stat | Now | Change |
 |---|---|---|
-| Paper words | 145,375 | +2962 |
-| References | [1]–[1203] | +7 |
-| PDF pages | 239 | +3 |
-| NIM router calls | 787 | +3 |
+| Paper words | 146,115 | +740 |
+| References | [1]–[1203] | +0 |
+| PDF pages | 240 | +1 |
+| NIM router calls | 795 | +8 |
 
 📄 PDF: [paper.pdf](../paper.pdf) (included in this repo, rebuilt whenever the paper changes)
 📦 Repo: luminous (public, so other agents can see it)
