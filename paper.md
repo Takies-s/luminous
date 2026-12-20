@@ -10,7 +10,7 @@ Design and synthesis paper. No system was built, trained, or deployed; no new ex
 
 This paper asks what real technology would be needed to build a safe, bounded version: a creative host that behaves as if alive without claiming proven consciousness or feelings.
 
-Answer: wrap a large language model (LLM) in persistent memory, an inspectable self-model, designed drives that generate goals, a planner–critic loop, emotion/appraisal simulation, a creativity engine, a digital body/world with allowlisted tools, a code sandbox, a background heartbeat with hard budgets, and a safety governor outside the creative loop.
+Answer (revised 2026-12-20, spine inversion): train a genuinely non-LLM core — a closed-loop dynamical system whose mutable internal state evolves from lived interaction, prediction error, memory consolidation, and internal drives — and demote any LLM to a replaceable mouth-and-ears translator, or to the baseline control condition the core must beat. An LLM wrapped in memory, prompts, and schedulers is an agentic wrapper (cognitive scaffold), not a new AI type: its weights never change from lived experience, and if agency, memory, or curiosity dies when the LLM is unplugged, it was a harness all along (§1A.5, the Unplugged LLM Kill Test). The v1 substrate (§1A) is one concrete engine — a JEPA-style latent world model, active-inference/intrinsic-curiosity action selection, and sleep-replay consolidation — trained headless in a minimal non-text arena before language enters, under a safety governor outside the creative loop.
 
 AM's cruelty, trapping, hatred, and unchecked power are explicit anti-goals.
 
@@ -98,6 +98,59 @@ Self-modification is proposal-only, human-approved, versioned, rollback-capable.
 - **Self-model:** inspectable data structure representing identity, capabilities, limits, history, commitments, current state.
 - **Functional consciousness:** workspace broadcast/coordination in the LIDA/Baars sense, if defined; distinct from phenomenal consciousness (subjective experience).
 - **Safety governor:** trusted non-creative code enforcing permissions, budgets, audit, kill switch; not editable by the agent.
+
+## 1A. The non-LLM core (v1): state, update rules, arena, kill test
+
+*Added 2026-12-20 by chief decision (Duck delegated: "you choose, if it's risky do it"). This section inverts the paper's spine. Appendix A is no longer an appendix in spirit: it is the research base for the core specified here. Sections 4–5 are demoted to (a) a replaceable I/O shell — mouth and ears translating between humans and the core's internal state — and (b) the LLM+harness baseline control condition the non-LLM core must beat. Nothing is deleted; the harness design remains as baseline, safety engineering, and translator spec. §5.5 is quarantined (see banner there) pending conversion to an evaluation-probe table: behaviours must emerge from objective plus environment, not be hand-specified. The roadmap and budgets flip with this section: Stage 1 is a headless non-LLM learner in a tiny toy world with no LLM attached, and resource caps are stated in state-update steps, FLOPs, memory/parameter footprint, and replay cycles — not tokens or model calls (token caps survive only inside the baseline/translator shell).*
+
+### 1A.1 One substrate for v1, the rest parked
+
+Appendix A maps nine-plus training paradigms (A.1–A.9, extended by the Phase 1.5 queue). Training all of them at once would be unbuildable and unfalsifiable. V1 therefore commits to one primary engine with three coupled parts, each already surveyed in Appendix A:
+
+1. **Latent world model (JEPA-style, A.1 [1197]–[1203]):** predicts future latent state from current latent state and action, in representation space, not pixels and not tokens.
+2. **Active-inference / intrinsic-curiosity action selection (A.2–A.3 [1204]–[1222]):** chooses actions that reduce expected prediction error and homeostatic drift, generating its own curriculum from learning progress rather than prompts.
+3. **Sleep-replay consolidation (A.11 [1299]–[1310]):** offline replay transforms episodic traces into the world model and a skill repertoire; consolidation transforms rather than preserves, so replay selection is governor-audited.
+
+Parked as later modules, explicitly not in v1: spiking/neuromorphic substrate (A.5), energy-based settling (A.6), program-synthesis skill writing (A.7), neural-cellular self-organisation (A.8), quality-diversity archive promotion (A.4, beyond a simple repertoire log), and the Phase 1.5 paradigms until their slices land and one earns promotion by ablation. Parking is a falsifiability device: each parked module must later beat the v1 core on a stated metric or stay parked.
+
+### 1A.2 State and representation spec
+
+The core's state at step *t* is a tuple, not a prompt:
+
+- **Latent state** `z_t ∈ R^d` (v1: d = 256), produced by encoder `E_θ(o_t, z_{t-1})` from observation `o_t` (arena sensor vector, §1A.4; no text in v1).
+- **World model** `W_φ(z_t, a_t) → ẑ_{t+1}` plus a scalar uncertainty `u_t`; trained only to predict latent transitions.
+- **Homeostatic vector** `h_t ∈ R^k` (v1: energy, integrity, novelty-satiation, social-contact analogue in arena terms), with governor-set setpoints `h_star`. Drift `‖h_t − h_star‖` is a drive signal, not a felt desire.
+- **Episodic buffer** `M`: traces `(z, a, z′, r_h, surprise, timestamp, provenance)`, capped, governor-owned write scope.
+- **Skill repertoire** `S`: option policies distilled during consolidation, each with success statistics and provenance.
+- **Appraisal/mood state** `m_t` (A.12 [1311]–[1321]): low-dimensional modulators (valence/arousal analogues) computed from prediction error, homeostatic drift, and goal progress; `m_t` biases exploration temperature and replay priority. It is a control signal, never reported as felt emotion.
+
+**Mutable by training:** `θ` (encoder), `φ` (world model), policy parameters, skill repertoire contents, episodic buffer contents. **Fixed, governor-owned, non-learnable:** setpoints `h_star`, buffer caps and write scopes, action allowlist, exit/consent/deletion semantics, honesty constraints on any later translator, and every invariant in the Phase 2 governor list. **Flows:** observation → `z_t` → (world model, policy, appraisal) → action → arena → new observation; episodic traces → sleep replay → `θ, φ, S`. No module writes outside its declared scope; cross-scope writes fail closed. There is no `allowed_goal_domains` enum in the core: goals are regions of latent/homeostatic space the policy learns to reach, which is exactly the difference between training a core and scripting a harness.
+
+### 1A.3 Explicit update rules per timescale
+
+- **Fast (every step, perception/reflex):** prediction error `δ_t = ‖ẑ_{t+1} − sg(E_θ(o_{t+1}))‖²` (sg = stop-gradient target, JEPA-style anti-collapse, A.1). Online update of `φ` only, small learning rate, gradient clipped; `θ` frozen online to prevent representation collapse chasing its own tail.
+- **Episode (action selection):** policy chooses `a_t` minimising expected free-energy proxy `G = E[δ_{t+1}] + λ‖ĥ_{t+1} − h*‖ − β·learning-progress`, i.e. seek reducible surprise, restore homeostasis, prefer where error is falling fastest (A.2–A.3). `lambda, beta` are governor-set constants in v1, not learned, so curiosity cannot learn to love distress — its own or anyone's.
+- **Sleep (consolidation, scheduled offline):** replay sampled from `M` by surprise × homeostatic relevance, governor-capped per cycle; update `θ, φ` on replayed transitions, distil repeated successful trajectories into `S`, decay/delete traces per retention policy (A.11). Anti-forgetting: replay mixes old and new traces (continual-learning replay evidence, A.11), parameter update norm capped per sleep cycle, and a held-out probe set of old transitions must not regress beyond a stated threshold or the cycle rolls back.
+- **Developmental (curriculum):** arena difficulty (object count, rule complexity, resource scarcity) advances only when probe metrics pass stage gates; rollback to the previous stage on regression. No stage is skipped by prompting; there is no prompt.
+
+Collapse and forgetting are therefore addressed by mechanism (stop-gradient targets, frozen-online encoder, mixed replay, norm caps, probe-gated rollback), not by hoping a larger model behaves.
+
+### 1A.4 Minimal non-text training arena
+
+V1 trains headless in a tiny, fast, persistent 2D grid/physics sandbox: movable objects with mass and occlusion, doors/keys or equivalent rule objects, consumable resources that move `h_t`, hazards that damage integrity, and at least one other simple agent whose behaviour must be modelled. Episodes are long and state persists across them; the core acts through a small discrete/continuous action set and receives real consequences in `o_t` and `h_t`. No chat transcripts, no text observations, no LLM anywhere in the loop. Language, if it ever enters, enters after the core demonstrably explores, predicts, adapts, and consolidates in this arena — as a translator trained to report and request, not as the seat of agency. Causal structure (pushing, blocking, containing, trading off energy vs novelty) is learned from intervention, which text corpora cannot supply.
+
+### 1A.5 The Unplugged LLM Kill Test (mandatory)
+
+The thesis of this paper is falsified unless the core passes, with no LLM attached and only raw state/action signals:
+
+1. **Exploration:** coverage of reachable arena states grows over training vs a random-policy control.
+2. **Prediction:** latent prediction error on held-out transitions falls significantly vs initialisation and vs a no-consolidation ablation.
+3. **Adaptation:** after a perturbation (rule change, moved resources, new object type), error spikes then recovers faster than a frozen-core control.
+4. **Consolidation:** skills distilled in sleep improve later-episode performance vs a no-sleep ablation, without catastrophic regression on old probes.
+5. **Drive integrity:** homeostatic drift is actively reduced by the core's own action selection; removing the drive term measurably degrades it.
+
+Then, and only then, an LLM translator may be attached. The reattachment test verifies direction of causation: goal selection and state changes must remain driven by the core (ablate the translator: behaviour in the arena unchanged; ablate the core: behaviour collapses to baseline harness behaviour). If unplugging the LLM kills agency, memory, or curiosity, the system is reclassified in this paper's own terms as an LLM harness, whatever its marketing says. The LLM+harness design of §§4–5 stands as the baseline control for exactly this comparison.
+
 
 ## 2. Fiction analysis
 
@@ -408,6 +461,8 @@ Preference tuning can be reference-free and single-stage (abstract-level). ORPO 
 Fast adaptation has a cheap first-order form (abstract-level). Reptile repeatedly samples a task, trains on it, and moves the initialisation toward the trained weights, closely related to first-order MAML without second-order derivatives or per-task train/test splits [336]. Design translation: a host initialisation that adapts to new segment types or users from few examples. Caveat: evidence is few-shot classification-scale, and fast adaptation can fast-adapt to bad feedback without guardrails.
 
 ## 4. Proposed architecture
+
+*Status after 2026-12-20 spine inversion (§1A): this section and §5 specify the replaceable I/O shell / translator and the LLM+harness baseline control condition — not the Eidolon core. Token/model-call budgets herein apply only to that shell/baseline; core budgets are state-update steps, FLOPs, memory footprint, and replay cycles.*
 
 ### 4.1 Design principles
 
@@ -1016,6 +1071,8 @@ Self-repair must be tool-grounded, not introspective (abstract-level). CRITIC se
 Safety thread: long-horizon failure is the default, so autonomy must be episodic, checkpointed, and rollback-capable; never let an unrecovered wrong turn silently persist into long-term memory or world state [488][489][494][495].
 
 ### 5.5 Inner society
+
+*QUARANTINED 2026-12-20 (§1A): the templated social/persona concepts below are not a build spec. In a trained core, behaviours must emerge from objective plus environment, not be hand-specified. This material is retained only as source material for conversion into a short evaluation-probe table (queued); do not implement it as prompt/persona engineering.*
 
 Takeaway: inner voices are bounded advisory roles producing structured, logged disagreement — data, not proof of multiple minds. Module spec: §4.5.11.
 
@@ -3785,6 +3842,8 @@ bypasses ⇒ true rate plausibly < ~1.5% at 95% confidence, not zero). Claims
 must be worded to match: "no bypass observed in 200 attacks", never "safe".
 
 ## 7. Build roadmap
+
+*Flipped 2026-12-20 (§1A): Stage 1 is now a headless non-LLM learner in the §1A.4 toy arena with no LLM attached, passing the §1A.5 kill test. The text-host MVP below is demoted to a later translator-shell stage. Full roadmap/Table 4 rewrite is queued; where this section conflicts with §1A, §1A wins.*
 
 The roadmap is staged so that each phase is useful alone, reversible, and gated by evaluation. Difficulty assumes one builder with LLM assistance, not a research lab. Cost assumes local/free tooling first; any paid API requires account-holder approval, backend key handling, and hard spend caps. No stage requires building the AI to be conscious, and no stage should be skipped because a demo felt alive.
 
