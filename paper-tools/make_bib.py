@@ -36,17 +36,17 @@ for n, e in entries:
     if url_s and url_s.endswith(")") and "(" not in url_s: url_s = url_s[:-1]
     doi = re.search(r"DOI:?\s*(10\.\S+?)(?:\.?\s|$)", e)
     arxiv = re.search(r"arXiv:([\d.]+v?\d*)", e)
-    year = re.search(r"\((\d{4})\)", e)
+    year = re.search(r"\((\d{4})(?:;|\))", e)
     title_m = re.search(r'"([^"]+)"', e)
     title = title_m.group(1) if title_m else e.split(",")[0]
     author = e[:title_m.start()].rstrip(" ,") if title_m else ""
-    author = re.sub(r"\(\d{4}\)\s*,?\s*$", "", author).strip(" ,")
+    author = re.sub(r"\(\d{4}(?:;.*)?\)\s*,?\s*$", "", author).strip(" ,")
     author = author.replace(" & ", " and ").replace(" et al.", " and others").replace(" et al", " and others")
     parts=[x.strip() for x in author.split(",")] if author else []
     if len(parts)>1 and all("." not in x and len(x.split())<=3 for x in parts):
         author=" and ".join(parts)  # surname-only list [62]-[96]
-    if author and "," not in author and " and " not in author:
-        author = "{{" + author + "}}"  # organisation / single name
+    if author and "," not in author and " and " not in author and " " in author:
+        author = "{{" + author + "}}"  # organisation / multiword single name
     etype = "book" if re.search(r"\(book\)|Springer", e) else ("article" if re.search(
         r"Journal|Transactions|Review|Nature|PNAS|Proceedings|NeurIPS|ICML|ICLR|Artificial Intelligence \d|Neural Networks|Psychological|Cognitive Systems|Progress in|Trends in|PLoS|Emotion Review", e) else "misc")
     fields = []
