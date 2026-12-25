@@ -1,7 +1,7 @@
 ---
 section: 
 level: 2
-words: 40506
+words: 40512
 refs_cited: 1608
 parent: "[[Project Eidolon Creating a New Type of Creative AI a Bounded Creative Host from Ringmaster]]"
 ---
@@ -1270,7 +1270,7 @@ Entries [62]–[96] are abstract-level verified unless stated otherwise; venues 
 
 [1216] Smith, Gasser (2005; Artificial Life 11(1-2), 13-29), "The development of embodied cognition: six lessons from babies", doi:10.1162/1064546053278973 https://pubmed.ncbi.nlm.nih.gov:443/15811218/ (full text verified 2026-12-23), accessed 2026-12-19.
 
-[1217] Held, Hein (1963; Journal of Comparative and Physiological Psychology 56(5), 872-876), "Movement-produced stimulation in the development of visually guided behavior", doi:10.1037/h0040546 https://psycnet.apa.org:443/doi/10.1037/h0040546 (abstract-level relied on), accessed 2026-12-19.
+[1217] Held, Hein (1963; Journal of Comparative and Physiological Psychology 56(5), 872-876), "Movement-produced stimulation in the development of visually guided behavior", doi:10.1037/h0040546 https://psycnet.apa.org:443/doi/10.1037/h0040546 (full-text verified 2026-12-26, [[1B.75 Abstract-level residue sweep batch 4 active movement magic numbers companion attachm|§1B.75]]), accessed 2026-12-19.
 
 [1218] Asada, Hosoda, Kuniyoshi, Ishiguro, Inui, Yoshikawa, Ogino, Yoshida (2009; IEEE Transactions on Autonomous Mental Development 1(1), 12-34), "Cognitive Developmental Robotics: A Survey", doi:10.1109/TAMD.2009.2021702 (full text verified 2026-12-23), accessed 2026-12-19.
 
@@ -1467,7 +1467,7 @@ Entries [62]–[96] are abstract-level verified unless stated otherwise; venues 
 [1318] Forgas (1995; Psychological Bulletin 117(1):39-66), "Mood and judgment: The affect infusion model (AIM)", doi:10.1037/0033-2909.117.1.39 https://doi.org/10.1037/0033-2909.117.1.39 (abstract-level relied on), accessed 2026-12-20.
 [1319] Baas, De Dreu, Nijstad (2008; Psychological Bulletin 134(6):779-806), "A meta-analysis of 25 years of mood-creativity research: Hedonic tone, activation, or regulatory focus?", doi:10.1037/a0012815 https://doi.org/10.1037/a0012815 (full text verified 2026-12-23), accessed 2026-12-20.
 [1320] Kuppens, Allen, Sheeber (2010; Psychological Science 21(7):984-991), "Emotional inertia and psychological maladjustment", doi:10.1177/0956797610372634 https://doi.org/10.1177/0956797610372634 (full text verified 2026-12-23), accessed 2026-12-20.
-[1321] Brown, Sokal, Friedman (2013; American Psychologist 68(9):801-813), "The complex dynamics of wishful thinking: The critical positivity ratio", doi:10.1037/a0032850 https://doi.org/10.1037/a0032850 (abstract-level relied on), accessed 2026-12-20.
+[1321] Brown, Sokal, Friedman (2013; American Psychologist 68(9):801-813), "The complex dynamics of wishful thinking: The critical positivity ratio", doi:10.1037/a0032850 https://doi.org/10.1037/a0032850 (full-text verified 2026-12-26, [[1B.75 Abstract-level residue sweep batch 4 active movement magic numbers companion attachm|§1B.75]]), accessed 2026-12-20.
 [1322] Ganguli et al. (2022; arXiv preprint), "Red Teaming Language Models to Reduce Harms: Methods, Scaling Behaviors, and Lessons Learned", arXiv:2209.07858 https://arxiv.org/abs/2209.07858 (full text verified 2026-12-24), accessed 2026-12-20.
 [1323] Perez, Huang, Song, Cai, Ring, Aslanides, Glaese, McAleese, Irving (2022; EMNLP 2022), "Red Teaming Language Models with Language Models", arXiv:2202.03286 https://arxiv.org/abs/2202.03286 (full text verified 2026-12-24), accessed 2026-12-20.
 [1324] Chao, Robey, Dobriban, Hassani, Pappas, Wong (2023; arXiv preprint), "Jailbreaking Black Box Large Language Models in Twenty Queries", arXiv:2310.08419 https://arxiv.org/abs/2310.08419 (full text verified 2026-12-24), accessed 2026-12-20.
@@ -1512,9 +1512,9 @@ Entries [62]–[96] are abstract-level verified unless stated otherwise; venues 
 
 [1349] Nass, Moon (2000; Journal of Social Issues 56(1):81-103), "Machines and Mindlessness: Social Responses to Computers", doi:10.1111/0022-4537.00153 https://doi.org/10.1111/0022-4537.00153 (abstract-level relied on), accessed 2026-12-21.
 
-[1350] Skjuve, Følstad, Fostervold, Brandtzaeg (2021; International Journal of Human-Computer Studies 149:102601), "My Chatbot Companion - a Study of Human-Chatbot Relationships", doi:10.1016/j.ijhcs.2021.102601 https://doi.org/10.1016/j.ijhcs.2021.102601 (abstract-level relied on), accessed 2026-12-21.
+[1350] Skjuve, Følstad, Fostervold, Brandtzaeg (2021; International Journal of Human-Computer Studies 149:102601), "My Chatbot Companion - a Study of Human-Chatbot Relationships", doi:10.1016/j.ijhcs.2021.102601 https://doi.org/10.1016/j.ijhcs.2021.102601 (full-text verified 2026-12-26, [[1B.75 Abstract-level residue sweep batch 4 active movement magic numbers companion attachm|§1B.75]]), accessed 2026-12-21.
 
-[1351] Croes, Antheunis (2021; Journal of Social and Personal Relationships 38(1):279-300), "Can we be friends with Mitsuku? A longitudinal study on the process of relationship formation between humans and a social chatbot", doi:10.1177/0265407520959463 https://doi.org/10.1177/0265407520959463 (abstract-level relied on), accessed 2026-12-21.
+[1351] Croes, Antheunis (2021; Journal of Social and Personal Relationships 38(1):279-300), "Can we be friends with Mitsuku? A longitudinal study on the process of relationship formation between humans and a social chatbot", doi:10.1177/0265407520959463 https://doi.org/10.1177/0265407520959463 (full-text verified 2026-12-26, [[1B.75 Abstract-level residue sweep batch 4 active movement magic numbers companion attachm|§1B.75]]), accessed 2026-12-21.
 
 [1352] Sprecher, Treger, Wondra, Hilaire, Wallpe (2013; Journal of Experimental Social Psychology 49(5):860-866), "Taking turns: Reciprocal self-disclosure promotes liking in initial interactions", doi:10.1016/j.jesp.2013.03.017 https://doi.org/10.1016/j.jesp.2013.03.017 (abstract-level relied on), accessed 2026-12-21.
 
@@ -1698,7 +1698,7 @@ Entries [62]–[96] are abstract-level verified unless stated otherwise; venues 
 
 [1442] Momeni, Rahmani, Scellier, Wright, McMahon, Wanjura, Li, Skalli, Berloff, Onodera, Oguz, Morichetti, del Hougne, Le Gallo, Sebastian, Mirhoseini, Zhang, Marković, Brunner, Moser, Gigan, Marquardt, Ozcan, Grollier, Liu, Psaltis, Alù, Fleury (2025; Nature 645(8079):53-61), "Training of physical neural networks", doi:10.1038/s41586-025-09384-2 https://doi.org/10.1038/s41586-025-09384-2 (full text verified 2026-12-24), accessed 2026-12-21.
 
-[1443] Sebastian, Le Gallo, Khaddam-Aljameh, Eleftheriou (2020; Nature Nanotechnology 15(7):529-544), "Memory devices and applications for in-memory computing", doi:10.1038/s41565-020-0655-z https://doi.org/10.1038/s41565-020-0655-z (abstract-level relied on), accessed 2026-12-21.
+[1443] Sebastian, Le Gallo, Khaddam-Aljameh, Eleftheriou (2020; Nature Nanotechnology 15(7):529-544), "Memory devices and applications for in-memory computing", doi:10.1038/s41565-020-0655-z https://doi.org/10.1038/s41565-020-0655-z (full-text verified 2026-12-26, [[1B.75 Abstract-level residue sweep batch 4 active movement magic numbers companion attachm|§1B.75]]), accessed 2026-12-21.
 
 [1444] Ambrogio, Narayanan, Tsai, Shelby, Boybat, di Nolfo, Sidler, Giordano, Bodini, Farinha, Killeen, Cheng, Jaoudi, Burr (2018; Nature 558(7708):60-67), "Equivalent-accuracy accelerated neural-network training using analogue memory", doi:10.1038/s41586-018-0180-5 https://doi.org/10.1038/s41586-018-0180-5 (abstract-level relied on), accessed 2026-12-21.
 
@@ -1712,7 +1712,7 @@ Entries [62]–[96] are abstract-level verified unless stated otherwise; venues 
 
 [1449] McMahon, Marandi, Haribara, Hamerly, Langrock, Tamate, Inagaki, Takesue, Utsunomiya, Aihara, Byer, Fejer, Mabuchi, Yamamoto (2016; Science 354(6312):614-617), "A fully programmable 100-spin coherent Ising machine with all-to-all connections", doi:10.1126/science.aah5178 https://doi.org/10.1126/science.aah5178 (full text verified 2026-12-24), accessed 2026-12-21.
 
-[1450] Wang, Roychowdhury (2019; UCNC 2019, LNCS 11493:232-256), "OIM: Oscillator-Based Ising Machines for Solving Combinatorial Optimisation Problems", doi:10.1007/978-3-030-19311-9_19 https://doi.org/10.1007/978-3-030-19311-9_19 (abstract-level relied on), accessed 2026-12-21.
+[1450] Wang, Roychowdhury (2019; UCNC 2019, LNCS 11493:232-256), "OIM: Oscillator-Based Ising Machines for Solving Combinatorial Optimisation Problems", doi:10.1007/978-3-030-19311-9_19 https://doi.org/10.1007/978-3-030-19311-9_19 (full-text verified 2026-12-26, [[1B.75 Abstract-level residue sweep batch 4 active movement magic numbers companion attachm|§1B.75]]), accessed 2026-12-21.
 
 [1451] Borders, Pervaiz, Fukami, Camsari, Ohno, Datta (2019; Nature 573(7774):390-393), "Integer factorization using stochastic magnetic tunnel junctions", doi:10.1038/s41586-019-1557-9 https://doi.org/10.1038/s41586-019-1557-9 (abstract-level relied on), accessed 2026-12-21.
 
