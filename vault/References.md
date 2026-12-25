@@ -1,7 +1,7 @@
 ---
 section: 
 level: 2
-words: 40517
+words: 40522
 refs_cited: 1608
 parent: "[[Project Eidolon Creating a New Type of Creative AI a Bounded Creative Host from Ringmaster]]"
 ---
@@ -1816,7 +1816,7 @@ Entries [62]–[96] are abstract-level verified unless stated otherwise; venues 
 
 [1501] Anderson (1972; ESD-TR-73-51, Electronic Systems Division, US Air Force), "Computer Security Technology Planning Study", DTIC AD0758206 (full text verified 2026-12-23), accessed 2026-12-22.
 
-[1502] Sha (2001; IEEE Software 18(4):20-28), "Using Simplicity to Control Complexity", doi:10.1109/MS.2001.936213 https://doi.org/10.1109/MS.2001.936213 (abstract-level relied on), accessed 2026-12-22.
+[1502] Sha (2001; IEEE Software 18(4):20-28), "Using Simplicity to Control Complexity", doi:10.1109/MS.2001.936213 https://doi.org/10.1109/MS.2001.936213 (full-text verified 2026-12-26, [[1B.77 Abstract-level residue sweep batch 6 the personas missing brakes and the simple core|§1B.77]]), accessed 2026-12-22; full text checked 2026-12-26.
 
 [1503] Leucker, Schallhart (2009; Journal of Logic and Algebraic Programming 78(5):293-303), "A Brief Account of Runtime Verification", doi:10.1016/j.jlap.2008.08.004 https://doi.org/10.1016/j.jlap.2008.08.004 (full text verified 2026-12-23), accessed 2026-12-22.
 
