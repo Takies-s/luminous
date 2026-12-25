@@ -1,7 +1,7 @@
 ---
 section: 
 level: 2
-words: 40496
+words: 40506
 refs_cited: 1608
 parent: "[[Project Eidolon Creating a New Type of Creative AI a Bounded Creative Host from Ringmaster]]"
 ---
@@ -2018,14 +2018,14 @@ Entries [62]–[96] are abstract-level verified unless stated otherwise; venues 
 
 [1602] Agre, Chapman (1987; AAAI-87, pp. 268-272), "Pengi: An Implementation of a Theory of Activity", https://cdn.aaai.org/AAAI/1987/AAAI87-048.pdf (full-text verified 2026-12-25, [[1B.73 Abstract-level residue sweep batch 2 contracts situated activity cognitive-cycle tim|§1B.73]])
 
-[1603] Dean, Boddy (1988; AAAI-88, pp. 49-54), "An Analysis of Time-Dependent Planning" (abstract-level relied on)
+[1603] Dean, Boddy (1988; AAAI-88, pp. 49-54), "An Analysis of Time-Dependent Planning", https://cdn.aaai.org/AAAI/1988/AAAI88-009.pdf (full-text verified 2026-12-25, [[1B.74 Abstract-level residue sweep batch 3 anytime deliberation and the cognitive cycle ve|§1B.74]])
 
-[1604] Russell, Zilberstein (1991; IJCAI-91), "Composing Real-Time Systems" (abstract-level relied on)
+[1604] Russell, Zilberstein (1991; IJCAI-91, pp. 212-217), "Composing Real-Time Systems", https://ijcai.org/proceedings/1991/32 (full-text verified 2026-12-25, [[1B.74 Abstract-level residue sweep batch 3 anytime deliberation and the cognitive cycle ve|§1B.74]])
 
 [1605] Zilberstein (1996; AI Magazine 17(3):73-83), "Using Anytime Algorithms in Intelligent Systems", http://rbr.cs.umass.edu/shlomo/papers/Zaimag96.html (abstract-level relied on)
 
 [1606] Madl, Baars, Franklin (2011; PLoS ONE 6(4):e14803), "The Timing of the Cognitive Cycle", doi:10.1371/journal.pone.0014803 https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0014803 (full-text verified 2026-12-25, [[1B.73 Abstract-level residue sweep batch 2 contracts situated activity cognitive-cycle tim|§1B.73]])
 
-[1607] Franklin, Madl, D'Mello, Snaider (2014; IEEE Transactions on Autonomous Mental Development), "LIDA: A Systems-level Architecture for Cognition, Emotion, and Learning", doi:10.1109/TAMD.2013.2277589 (abstract-level relied on)
+[1607] Franklin, Madl, D'Mello, Snaider (2014; IEEE Transactions on Autonomous Mental Development), "LIDA: A Systems-level Architecture for Cognition, Emotion, and Learning", doi:10.1109/TAMD.2013.2277589 (full-text verified 2026-12-25 via author manuscript, [[1B.74 Abstract-level residue sweep batch 3 anytime deliberation and the cognitive cycle ve|§1B.74]])
 
 [1608] Labash, Fletzer, Majoral, Vicente (2023; ICML, PMLR, pp. 18153-18170), "Emergence of Adaptive Circadian Rhythms in Deep Reinforcement Learning", arXiv:2307.12143 https://arxiv.org/abs/2307.12143 (full-text verified 2026-12-25, [[1B.73 Abstract-level residue sweep batch 2 contracts situated activity cognitive-cycle tim|§1B.73]])
