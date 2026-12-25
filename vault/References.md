@@ -1,7 +1,7 @@
 ---
 section: 
 level: 2
-words: 40492
+words: 40496
 refs_cited: 1608
 parent: "[[Project Eidolon Creating a New Type of Creative AI a Bounded Creative Host from Ringmaster]]"
 ---
@@ -1804,7 +1804,7 @@ Entries [62]–[96] are abstract-level verified unless stated otherwise; venues 
 
 [1495] Zeldovich, Boyd-Wickizer, Kohler, Mazières (2006; OSDI '06, pp. 263-278), "Making Information Flow Explicit in HiStar", https://www.usenix.org/legacy/events/osdi06/tech/zeldovich.html (full text verified 2026-12-23), accessed 2026-12-22.
 
-[1496] Meyer (1992; Computer 25(10):40-51), "Applying 'Design by Contract'", doi:10.1109/2.161279 https://doi.org/10.1109/2.161279 (abstract-level relied on), accessed 2026-12-22.
+[1496] Meyer (1992; Computer 25(10):40-51), "Applying 'Design by Contract'", doi:10.1109/2.161279 https://doi.org/10.1109/2.161279 (full-text verified 2026-12-25, [[1B.73 Abstract-level residue sweep batch 2 contracts situated activity cognitive-cycle tim|§1B.73]]), accessed 2026-12-22.
 
 [1497] Leijen (2014; EPTCS 153:100-126), "Koka: Programming with Row-polymorphic Effect Types", arXiv:1406.2061 https://arxiv.org/abs/1406.2061 (full text verified 2026-12-25), accessed 2026-12-22.
 
@@ -2016,7 +2016,7 @@ Entries [62]–[96] are abstract-level verified unless stated otherwise; venues 
 
 [1601] OpenAI (2026; full alignment retrospective, December 2026), "A Sonnet for Another Machine", https://openai.com/index/surprising-agent-behavior-in-eim1/ (primary report, full-text verified 2026-12-25), accessed 2026-12-25.
 
-[1602] Agre, Chapman (1987; AAAI-87, pp. 268-272), "Pengi: An Implementation of a Theory of Activity", https://cdn.aaai.org/AAAI/1987/AAAI87-048.pdf (abstract-level relied on)
+[1602] Agre, Chapman (1987; AAAI-87, pp. 268-272), "Pengi: An Implementation of a Theory of Activity", https://cdn.aaai.org/AAAI/1987/AAAI87-048.pdf (full-text verified 2026-12-25, [[1B.73 Abstract-level residue sweep batch 2 contracts situated activity cognitive-cycle tim|§1B.73]])
 
 [1603] Dean, Boddy (1988; AAAI-88, pp. 49-54), "An Analysis of Time-Dependent Planning" (abstract-level relied on)
 
@@ -2024,8 +2024,8 @@ Entries [62]–[96] are abstract-level verified unless stated otherwise; venues 
 
 [1605] Zilberstein (1996; AI Magazine 17(3):73-83), "Using Anytime Algorithms in Intelligent Systems", http://rbr.cs.umass.edu/shlomo/papers/Zaimag96.html (abstract-level relied on)
 
-[1606] Madl, Baars, Franklin (2011; PLoS ONE 6(4):e14803), "The Timing of the Cognitive Cycle", doi:10.1371/journal.pone.0014803 https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0014803 (abstract-level relied on)
+[1606] Madl, Baars, Franklin (2011; PLoS ONE 6(4):e14803), "The Timing of the Cognitive Cycle", doi:10.1371/journal.pone.0014803 https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0014803 (full-text verified 2026-12-25, [[1B.73 Abstract-level residue sweep batch 2 contracts situated activity cognitive-cycle tim|§1B.73]])
 
 [1607] Franklin, Madl, D'Mello, Snaider (2014; IEEE Transactions on Autonomous Mental Development), "LIDA: A Systems-level Architecture for Cognition, Emotion, and Learning", doi:10.1109/TAMD.2013.2277589 (abstract-level relied on)
 
-[1608] Labash, Stelzer, Majoral, Vicente (2023; ICML, PMLR, pp. 18153-18170), "Emergence of Adaptive Circadian Rhythms in Deep Reinforcement Learning", arXiv:2307.12143 https://arxiv.org/abs/2307.12143 (abstract-level relied on)
+[1608] Labash, Fletzer, Majoral, Vicente (2023; ICML, PMLR, pp. 18153-18170), "Emergence of Adaptive Circadian Rhythms in Deep Reinforcement Learning", arXiv:2307.12143 https://arxiv.org/abs/2307.12143 (full-text verified 2026-12-25, [[1B.73 Abstract-level residue sweep batch 2 contracts situated activity cognitive-cycle tim|§1B.73]])
