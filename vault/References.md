@@ -1,7 +1,7 @@
 ---
 section: 
 level: 2
-words: 40512
+words: 40517
 refs_cited: 1608
 parent: "[[Project Eidolon Creating a New Type of Creative AI a Bounded Creative Host from Ringmaster]]"
 ---
@@ -1461,7 +1461,7 @@ Entries [62]–[96] are abstract-level verified unless stated otherwise; venues 
 [1312] Smith, Ellsworth (1985; Journal of Personality and Social Psychology 48(4):813-838), "Patterns of cognitive appraisal in emotion", doi:10.1037/0022-3514.48.4.813 https://doi.org/10.1037/0022-3514.48.4.813 (abstract-level relied on), accessed 2026-12-20.
 [1313] Moors, Ellsworth, Scherer, Frijda (2013; Emotion Review 5(2):119-124), "Appraisal theories of emotion: State of the art and future development", doi:10.1177/1754073912468165 https://doi.org/10.1177/1754073912468165 (full text verified 2026-12-23), accessed 2026-12-20.
 [1314] Keramati, Gutkin (2014; eLife 3:e04811), "Homeostatic reinforcement learning for integrating reward collection and physiological stability", doi:10.7554/eLife.04811 https://doi.org/10.7554/eLife.04811 (full text verified 2026-12-23), accessed 2026-12-20.
-[1315] Dias, Mascarenhas, Paiva (2014; Emotion Modeling, Lecture Notes in Computer Science 8750:44-56), "FAtiMA Modular: Towards an agent architecture with a generic appraisal framework", doi:10.1007/978-3-319-12973-0_3 https://doi.org/10.1007/978-3-319-12973-0_3 (abstract-level relied on), accessed 2026-12-20.
+[1315] Dias, Mascarenhas, Paiva (2014; Emotion Modeling, Lecture Notes in Computer Science 8750:44-56), "FAtiMA Modular: Towards an agent architecture with a generic appraisal framework", doi:10.1007/978-3-319-12973-0_3 https://doi.org/10.1007/978-3-319-12973-0_3 (full-text verified 2026-12-26, [[1B.76 Abstract-level residue sweep batch 5 appraisal machinery creativity raters mindless |§1B.76]]), accessed 2026-12-20.
 [1316] Gebhard (2005; AAMAS '05:29-36), "ALMA: A layered model of affect", doi:10.1145/1082473.1082478 https://doi.org/10.1145/1082473.1082478 (full text verified 2026-12-23), accessed 2026-12-20.
 [1317] Schwarz, Clore (1983; Journal of Personality and Social Psychology 45(3):513-523), "Mood, misattribution, and judgments of well-being: Informative and directive functions of affective states", doi:10.1037/0022-3514.45.3.513 https://doi.org/10.1037/0022-3514.45.3.513 (full text verified 2026-12-23), accessed 2026-12-20.
 [1318] Forgas (1995; Psychological Bulletin 117(1):39-66), "Mood and judgment: The affect infusion model (AIM)", doi:10.1037/0033-2909.117.1.39 https://doi.org/10.1037/0033-2909.117.1.39 (abstract-level relied on), accessed 2026-12-20.
@@ -1486,9 +1486,9 @@ Entries [62]–[96] are abstract-level verified unless stated otherwise; venues 
 
 [1336] Amabile (1982; Journal of Personality and Social Psychology 43(5):997-1013), "Social psychology of creativity: A consensual assessment technique", doi:10.1037/0022-3514.43.5.997 https://doi.org/10.1037/0022-3514.43.5.997 (abstract-level relied on), accessed 2026-12-21.
 
-[1337] Kaufman, Baer, Cole, Sexton (2008; Creativity Research Journal 20(2):171-178), "A Comparison of Expert and Nonexpert Raters Using the Consensual Assessment Technique", doi:10.1080/10400410802059929 https://doi.org/10.1080/10400410802059929 (abstract-level relied on), accessed 2026-12-21.
+[1337] Kaufman, Baer, Cole, Sexton (2008; Creativity Research Journal 20(2):171-178), "A Comparison of Expert and Nonexpert Raters Using the Consensual Assessment Technique", doi:10.1080/10400410802059929 https://doi.org/10.1080/10400410802059929 (full-text verified 2026-12-26, [[1B.76 Abstract-level residue sweep batch 5 appraisal machinery creativity raters mindless |§1B.76]]), accessed 2026-12-21.
 
-[1338] Runco, Acar (2012; Creativity Research Journal 24(1):66-75), "Divergent Thinking as an Indicator of Creative Potential", doi:10.1080/10400419.2012.652929 https://doi.org/10.1080/10400419.2012.652929 (abstract-level relied on), accessed 2026-12-21.
+[1338] Runco, Acar (2012; Creativity Research Journal 24(1):66-75), "Divergent Thinking as an Indicator of Creative Potential", doi:10.1080/10400419.2012.652929 https://doi.org/10.1080/10400419.2012.652929 (full-text verified 2026-12-26, [[1B.76 Abstract-level residue sweep batch 5 appraisal machinery creativity raters mindless |§1B.76]]), accessed 2026-12-21.
 
 [1339] Olson, Nahas, Chmoulevitch, Cropper, Webb (2021; Proceedings of the National Academy of Sciences 118(25):e2022340118), "Naming unrelated words predicts creativity", doi:10.1073/pnas.2022340118 https://doi.org/10.1073/pnas.2022340118 (full text verified 2026-12-24), accessed 2026-12-21.
 
@@ -1510,13 +1510,13 @@ Entries [62]–[96] are abstract-level verified unless stated otherwise; venues 
 
 [1348] Epley, Waytz, Cacioppo (2007; Psychological Review 114(4):864-886), "On Seeing Human: A Three-Factor Theory of Anthropomorphism", doi:10.1037/0033-295X.114.4.864 https://doi.org/10.1037/0033-295X.114.4.864 (full text verified 2026-12-24), accessed 2026-12-21.
 
-[1349] Nass, Moon (2000; Journal of Social Issues 56(1):81-103), "Machines and Mindlessness: Social Responses to Computers", doi:10.1111/0022-4537.00153 https://doi.org/10.1111/0022-4537.00153 (abstract-level relied on), accessed 2026-12-21.
+[1349] Nass, Moon (2000; Journal of Social Issues 56(1):81-103), "Machines and Mindlessness: Social Responses to Computers", doi:10.1111/0022-4537.00153 https://doi.org/10.1111/0022-4537.00153 (full-text verified 2026-12-26, [[1B.76 Abstract-level residue sweep batch 5 appraisal machinery creativity raters mindless |§1B.76]]), accessed 2026-12-21.
 
 [1350] Skjuve, Følstad, Fostervold, Brandtzaeg (2021; International Journal of Human-Computer Studies 149:102601), "My Chatbot Companion - a Study of Human-Chatbot Relationships", doi:10.1016/j.ijhcs.2021.102601 https://doi.org/10.1016/j.ijhcs.2021.102601 (full-text verified 2026-12-26, [[1B.75 Abstract-level residue sweep batch 4 active movement magic numbers companion attachm|§1B.75]]), accessed 2026-12-21.
 
 [1351] Croes, Antheunis (2021; Journal of Social and Personal Relationships 38(1):279-300), "Can we be friends with Mitsuku? A longitudinal study on the process of relationship formation between humans and a social chatbot", doi:10.1177/0265407520959463 https://doi.org/10.1177/0265407520959463 (full-text verified 2026-12-26, [[1B.75 Abstract-level residue sweep batch 4 active movement magic numbers companion attachm|§1B.75]]), accessed 2026-12-21.
 
-[1352] Sprecher, Treger, Wondra, Hilaire, Wallpe (2013; Journal of Experimental Social Psychology 49(5):860-866), "Taking turns: Reciprocal self-disclosure promotes liking in initial interactions", doi:10.1016/j.jesp.2013.03.017 https://doi.org/10.1016/j.jesp.2013.03.017 (abstract-level relied on), accessed 2026-12-21.
+[1352] Sprecher, Treger, Wondra, Hilaire, Wallpe (2013; Journal of Experimental Social Psychology 49(5):860-866), "Taking turns: Reciprocal self-disclosure promotes liking in initial interactions", doi:10.1016/j.jesp.2013.03.017 https://doi.org/10.1016/j.jesp.2013.03.017 (full-text verified 2026-12-26, [[1B.76 Abstract-level residue sweep batch 5 appraisal machinery creativity raters mindless |§1B.76]]), accessed 2026-12-21.
 
 [1353] Laestadius, Bishop, Gonzalez, Illenčík, Campos-Castillo (2024; New Media & Society 26(10):5923-5941), "Too human and not human enough: A grounded theory analysis of mental health harms from emotional dependence on the social chatbot Replika", doi:10.1177/14614448221142007 https://doi.org/10.1177/14614448221142007 (full text verified 2026-12-24), accessed 2026-12-21.
 

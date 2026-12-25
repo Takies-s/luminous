@@ -36,3 +36,4 @@ parent: "[[Project Eidolon Creating a New Type of Creative AI a Bounded Creative
 - [[1B.73 Abstract-level residue sweep batch 2 contracts situated activity cognitive-cycle tim]]
 - [[1B.74 Abstract-level residue sweep batch 3 anytime deliberation and the cognitive cycle ve]]
 - [[1B.75 Abstract-level residue sweep batch 4 active movement magic numbers companion attachm]]
+- [[1B.76 Abstract-level residue sweep batch 5 appraisal machinery creativity raters mindless ]]
