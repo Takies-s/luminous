@@ -1,0 +1,29 @@
+---
+section: 
+level: 2
+words: 310
+refs_cited: 0
+parent: "[[Project Eidolon Creating a New Type of Creative AI a Bounded Creative Host from Ringmaster]]"
+---
+# Glossary
+
+- **ACT-R** (Adaptive Control of Thought—Rational): a cognitive architecture modelling human memory and rule-based cognition.
+- **CoALA** (Cognitive Architectures for Language Agents): a framework organising LLM agents into memory types, action spaces, and decision procedures.
+- **GWT** (Global Workspace Theory): a consciousness theory in which selected information is broadcast widely to specialist processes.
+- **ICM** (Intrinsic Curiosity Module): a reinforcement-learning module rewarding prediction error about the consequences of the agent's own actions.
+- **IIT** (Integrated Information Theory): a consciousness theory quantifying integrated information (phi) in a system.
+- **JEPA** (Joint Embedding Predictive Architecture): a world-model approach that predicts abstract representations of future states, not raw pixels.
+- **LIDA** (Learning Intelligent Distribution Agent): a cognitive architecture built around a global-workspace cognitive cycle.
+- **LLM** (large language model): a neural model trained on large text corpora to predict and generate language.
+- **MRKL** (Modular Reasoning, Knowledge and Language): a neuro-symbolic architecture routing queries to specialist modules and tools.
+- **OCC** (Ortony, Clore and Collins model): an appraisal theory deriving emotion types from evaluations of events, agents, and objects.
+- **ReAct** (Reasoning and Acting): an agent loop interleaving reasoning traces with actions and observations.
+- **Reflexion**: verbal reinforcement learning in which an agent stores natural-language reflections on failed trials for later attempts.
+- **RLAIF** (reinforcement learning from AI feedback): preference training using AI-generated judgements instead of human labels.
+- **RLHF** (reinforcement learning from human feedback): preference training using human rankings of model outputs.
+- **RND** (Random Network Distillation): a curiosity method rewarding states whose features a predictor network cannot yet predict.
+- **SayCan**: an affordance-filtered planner that combines language-model proposals with learned estimates of what a robot can actually do.
+- **SOAR**: a cognitive architecture based on problem spaces, operators, and chunking of learned procedures.
+- **Tree of Thoughts**: a search method exploring multiple branching reasoning paths and evaluating them before committing.
+
+---
