@@ -32,3 +32,4 @@ parent: "[[Project Eidolon Creating a New Type of Creative AI a Bounded Creative
 - [[1B.69 Full-text verification batch 28 the 1B.381B.39 hybrid-failure and claimevidence refe]]
 - [[1B.70 Full-text verification batch 29 the 1B.401B.41 naming and weakest-evidence reference]]
 - [[1B.71 Continuous existence the Eidolon is not turn-based and conversation is an event not ]]
+- [[1B.72 Abstract-level residue sweep batch 1 six load-bearing references verified in full te]]

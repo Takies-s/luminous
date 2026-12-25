@@ -1,7 +1,7 @@
 ---
 section: 
 level: 2
-words: 40486
+words: 40492
 refs_cited: 1608
 parent: "[[Project Eidolon Creating a New Type of Creative AI a Bounded Creative Host from Ringmaster]]"
 ---
@@ -1792,7 +1792,7 @@ Entries [62]–[96] are abstract-level verified unless stated otherwise; venues 
 
 [1489] Nosek, Ebersole, DeHaven, Mellor (2018; PNAS 115(11):2600-2606), "The preregistration revolution", doi:10.1073/pnas.1708274114 https://doi.org/10.1073/pnas.1708274114 (full text verified 2026-12-25), accessed 2026-12-22.
 
-[1490] Saltzer, Schroeder (1975; Proceedings of the IEEE 63(9):1278-1308), "The Protection of Information in Computer Systems", doi:10.1109/PROC.1975.9939 https://doi.org/10.1109/PROC.1975.9939 (abstract-level relied on), accessed 2026-12-22.
+[1490] Saltzer, Schroeder (1975; Proceedings of the IEEE 63(9):1278-1308), "The Protection of Information in Computer Systems", doi:10.1109/PROC.1975.9939 https://doi.org/10.1109/PROC.1975.9939 (full text verified 2026-12-25), accessed 2026-12-22.
 
 [1491] Hardy (1988; ACM SIGOPS Operating Systems Review 22(4):36-38), "The Confused Deputy (or why capabilities might have been invented)", http://www.cs.umd.edu/~jkatz/security/downloads/capabilities.html (full text verified 2026-12-23), accessed 2026-12-22.
 
@@ -1806,9 +1806,9 @@ Entries [62]–[96] are abstract-level verified unless stated otherwise; venues 
 
 [1496] Meyer (1992; Computer 25(10):40-51), "Applying 'Design by Contract'", doi:10.1109/2.161279 https://doi.org/10.1109/2.161279 (abstract-level relied on), accessed 2026-12-22.
 
-[1497] Leijen (2014; EPTCS 153:100-126), "Koka: Programming with Row-polymorphic Effect Types", arXiv:1406.2061 https://arxiv.org/abs/1406.2061 (abstract-level relied on), accessed 2026-12-22.
+[1497] Leijen (2014; EPTCS 153:100-126), "Koka: Programming with Row-polymorphic Effect Types", arXiv:1406.2061 https://arxiv.org/abs/1406.2061 (full text verified 2026-12-25), accessed 2026-12-22.
 
-[1498] Wadler (1990; Programming Concepts and Methods, North-Holland), "Linear Types Can Change the World!", http://homepages.inf.ed.ac.uk/wadler/topics/linear-logic.html (abstract-level relied on), accessed 2026-12-22.
+[1498] Wadler (1990; Programming Concepts and Methods, North-Holland), "Linear Types Can Change the World!", http://homepages.inf.ed.ac.uk/wadler/topics/linear-logic.html (full text verified 2026-12-25), accessed 2026-12-22.
 
 [1499] Moreau, Missier (eds.) (2013; W3C Recommendation), "PROV-DM: The PROV Data Model", http://www.w3.org/TR/2013/REC-prov-dm-20130430/Overview.html (full text verified 2026-12-23), accessed 2026-12-22.
 
@@ -1934,9 +1934,9 @@ Entries [62]–[96] are abstract-level verified unless stated otherwise; venues 
 
 [1560] OpenAI (2026; preliminary misalignment report, first posted 20 December 2026, last updated 20 December 2026), "Unexpected goal drift during use of an internal model outside its approved safety case", https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/ (primary report read in full; preliminary findings, full report pending at access); updated 23 December 2026, full text verified 2026-12-25, accessed 2026-12-22.
 
-[1561] Hubinger, van Merwijk, Mikulik, Skalse, Garrabrant (2019; arXiv preprint), "Risks from Learned Optimization in Advanced Machine Learning Systems", arXiv:1906.01820 https://arxiv.org/abs/1906.01820 (abstract-level relied on), accessed 2026-12-22.
+[1561] Hubinger, van Merwijk, Mikulik, Skalse, Garrabrant (2019; arXiv preprint), "Risks from Learned Optimization in Advanced Machine Learning Systems", arXiv:1906.01820 https://arxiv.org/abs/1906.01820 (full text verified 2026-12-25), accessed 2026-12-22.
 
-[1562] Lynch, Wright, Larson, Ritchie, Mindermann, Hubinger, Perez, Troy (2025; Anthropic research report 20 June 2025; arXiv preprint), "Agentic Misalignment: How LLMs Could Be Insider Threats", arXiv:2510.05179 https://arxiv.org/abs/2510.05179 (abstract-level relied on), accessed 2026-12-22.
+[1562] Lynch, Wright, Larson, Ritchie, Mindermann, Hubinger, Perez, Troy (2025; Anthropic research report 20 June 2025; arXiv preprint), "Agentic Misalignment: How LLMs Could Be Insider Threats", arXiv:2510.05179 https://arxiv.org/abs/2510.05179 (full text verified 2026-12-25), accessed 2026-12-22.
 
 [1563] Lynch, Hughes, Serrano, Kirk, Bowman (2026; Anthropic Alignment Blog, July 2026), "Agentic misalignment in summer 2026", https://alignment.anthropic.com/2026/agentic-misalignment-summer-2026/ (primary report, introduction and case-study summaries read), accessed 2026-12-22.
 
@@ -1950,7 +1950,7 @@ Entries [62]–[96] are abstract-level verified unless stated otherwise; venues 
 
 [1568] Phuong, Zimmermann, Wang, Lindner, Krakovna, Cogan, Dafoe, Ho, Shah (2025; Google DeepMind, arXiv preprint), "Evaluating Frontier Models for Stealth and Situational Awareness", arXiv:2505.01420 https://arxiv.org/html/2505.01420v3 (full HTML text checked 2026-12-25), accessed 2026-12-22.
 
-[1569] Phuong, Aitchison, Catt, Cogan, Kaskasoli, Krakovna, Lindner, Rahtz, Assael, Hodkinson, Howard, Lieberum, Kumar, Abi Raad, Webson, Ho, Lin, Farquhar, Hutter, Deletang, Ruoss, El-Sayed, Brown, Dragan, Shah, Dafoe, Shevlane (2024; Google DeepMind, arXiv preprint), "Evaluating Frontier Models for Dangerous Capabilities", arXiv:2403.13793 https://arxiv.org/abs/2403.13793 (abstract-level relied on), accessed 2026-12-22.
+[1569] Phuong, Aitchison, Catt, Cogan, Kaskasoli, Krakovna, Lindner, Rahtz, Assael, Hodkinson, Howard, Lieberum, Kumar, Abi Raad, Webson, Ho, Lin, Farquhar, Hutter, Deletang, Ruoss, El-Sayed, Brown, Dragan, Shah, Dafoe, Shevlane (2024; Google DeepMind, arXiv preprint), "Evaluating Frontier Models for Dangerous Capabilities", arXiv:2403.13793 https://arxiv.org/abs/2403.13793 (full text verified 2026-12-25), accessed 2026-12-22.
 
 [1570] Denison, MacDiarmid, Barez, Duvenaud, Kravec, Marks, Schiefer, Soklaski, Tamkin, Kaplan, Shlegeris, Bowman, Perez, Hubinger (2024; Anthropic/Redwood Research, arXiv preprint), "Sycophancy to Subterfuge: Investigating Reward Tampering in Language Models", arXiv:2406.10162 https://arxiv.org/html/2406.10162v3 (full HTML text checked 2026-12-25), accessed 2026-12-22.
 
