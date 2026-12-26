@@ -45,3 +45,4 @@ parent: "[[Project Eidolon Creating a New Type of Creative AI a Bounded Creative
 - [[1B.82 Pre-1197 verification batch 4 interfaces retrieval neural engines and memorisation c]]
 - [[1B.83 Pre-1197 verification batch 5 the world-building generation stack checked in full te]]
 - [[1B.84 Pre-1197 verification batch 6 the LLM-agent harness baseline checked in full text]]
+- [[1B.85 Pre-1197 verification batch 7 societies games bodies taste and output provenance che]]
