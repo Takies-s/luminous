@@ -38,3 +38,4 @@ parent: "[[Project Eidolon Creating a New Type of Creative AI a Bounded Creative
 - [[1B.75 Abstract-level residue sweep batch 4 active movement magic numbers companion attachm]]
 - [[1B.76 Abstract-level residue sweep batch 5 appraisal machinery creativity raters mindless ]]
 - [[1B.77 Abstract-level residue sweep batch 6 the personas missing brakes and the simple core]]
+- [[1B.78 Abstract-level residue sweep batch 7 retiring the unreachable eighteen from load-bea]]

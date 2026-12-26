@@ -1,7 +1,7 @@
 ---
 section: 
 level: 2
-words: 40522
+words: 40527
 refs_cited: 1608
 parent: "[[Project Eidolon Creating a New Type of Creative AI a Bounded Creative Host from Ringmaster]]"
 ---
@@ -1504,7 +1504,7 @@ Entries [62]–[96] are abstract-level verified unless stated otherwise; venues 
 
 [1345] Haase, Hanel, Pokutta (2025; arXiv preprint), "Has the Creativity of Large-Language Models peaked? An analysis of inter- and intra-LLM variability", arXiv:2504.12320 https://arxiv.org/abs/2504.12320 (full text verified 2026-12-24), accessed 2026-12-21.
 
-[1346] Horton, Wohl (1956; Psychiatry 19(3):215-229), "Mass Communication and Para-Social Interaction: Observations on Intimacy at a Distance", doi:10.1080/00332747.1956.11023049 https://doi.org/10.1080/00332747.1956.11023049 (abstract-level relied on), accessed 2026-12-21.
+[1346] Horton, Wohl (1956; Psychiatry 19(3):215-229), "Mass Communication and Para-Social Interaction: Observations on Intimacy at a Distance", doi:10.1080/00332747.1956.11023049 https://doi.org/10.1080/00332747.1956.11023049 (full-text verified 2026-12-26, [[1B.77 Abstract-level residue sweep batch 6 the personas missing brakes and the simple core|§1B.77]]), accessed 2026-12-21; full text checked 2026-12-26.
 
 [1347] Dibble, Hartmann, Rosaen (2016; Human Communication Research 42(1):21-44), "Parasocial Interaction and Parasocial Relationship: Conceptual Clarification and a Critical Assessment of Measures", doi:10.1111/hcre.12063 https://doi.org/10.1111/hcre.12063 (full text verified 2026-12-24), accessed 2026-12-21.
 
