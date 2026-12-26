@@ -39,3 +39,4 @@ parent: "[[Project Eidolon Creating a New Type of Creative AI a Bounded Creative
 - [[1B.76 Abstract-level residue sweep batch 5 appraisal machinery creativity raters mindless ]]
 - [[1B.77 Abstract-level residue sweep batch 6 the personas missing brakes and the simple core]]
 - [[1B.78 Abstract-level residue sweep batch 7 retiring the unreachable eighteen from load-bea]]
+- [[1B.79 Pre-1197 verification batch 1 the fifteen most-cited early references checked in ful]]
