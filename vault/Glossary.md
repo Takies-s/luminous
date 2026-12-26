@@ -47,3 +47,4 @@ parent: "[[Project Eidolon Creating a New Type of Creative AI a Bounded Creative
 - [[1B.84 Pre-1197 verification batch 6 the LLM-agent harness baseline checked in full text]]
 - [[1B.85 Pre-1197 verification batch 7 societies games bodies taste and output provenance che]]
 - [[1B.86 Pre-1197 verification batch 8 continual learning memory imagination and open-endedne]]
+- [[1B.87 Pre-1197 verification batch 9 alignment orchestration self-models and output control]]
