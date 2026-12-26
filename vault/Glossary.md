@@ -43,3 +43,4 @@ parent: "[[Project Eidolon Creating a New Type of Creative AI a Bounded Creative
 - [[1B.80 Pre-1197 verification batch 2 memory interruption scheming and the archive reference]]
 - [[1B.81 Pre-1197 verification batch 3 adaptation long horizons intrinsic motivation and crea]]
 - [[1B.82 Pre-1197 verification batch 4 interfaces retrieval neural engines and memorisation c]]
+- [[1B.83 Pre-1197 verification batch 5 the world-building generation stack checked in full te]]
